@@ -1,2 +1,31 @@
-# cours-rust
-Aprentissage du Rust avec des cours et excercices
+# Parcours d'apprentissage Rust
+
+Formation progressive en Rust, du niveau débutant à l'autonomie sur des projets avancés, avec un objectif au **30 novembre 2027**.
+
+## Objectifs
+- Étudier régulièrement, environ **20 à 30 minutes par séance**.
+- Lire un cours détaillé de **10 à 15 minutes**.
+- Réaliser trois exercices par séance : simple, moyen et difficile.
+- Construire un projet concret à la fin de chaque phase.
+- Comprendre le langage et son écosystème, pas seulement recopier des exemples.
+
+## Organisation
+- [Programme des phases](docs/PROGRAMME.md)
+- [Progression personnelle](docs/PROGRESSION.md)
+- [Conventions pédagogiques](docs/CONVENTIONS.md)
+- [Journal des séances](docs/JOURNAL.md)
+- [Phases et cours](phases/)
+- [Projets fil rouge](projets/)
+
+## Méthode de travail
+Les cours sont rédigés en français. Les exercices sont proposés sans solution immédiate. Les corrections sont ajoutées après tentative et discussion. Une phase est validée par les compétences acquises et son projet final, pas uniquement par le nombre de cours lus.
+
+## Environnements
+1. **Rust Playground** pour les premières notions et les exemples compatibles.
+2. **Cargo en local** dès que les projets nécessitent plusieurs fichiers, des dépendances ou des tests.
+3. **Cible embarquée et carte RP2350** lorsque les bases Rust et no_std seront suffisamment solides.
+
+Le Playground ne remplace pas un environnement local : les applications desktop Tauri, les serveurs réseau complets et les programmes exécutés sur un microcontrôleur nécessitent un environnement adapté.
+
+## Suivi
+Le dépôt est la source de vérité pour les cours et la progression validée. Les conversations ChatGPT servent aux séances, aux questions et aux corrections. Après chaque séance ou validation importante, le journal et la progression sont mis à jour.
