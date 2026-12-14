@@ -32,3 +32,12 @@ Les prochaines entrées préciseront le numéro du cours, les exercices tentés,
 - **Exercice 3 — Système de supervision :** validé. Quatre variables déclarées ; seules la température et l'état du moteur sont mutables, car elles sont réaffectées.
 - **Bilan : Jour 002 validé.**
 - Prochaine séance : Jour 003 — Opérateurs et expressions.
+
+## 14 décembre 2026 — Jour 003 : Opérateurs et expressions
+- Étude des opérateurs arithmétiques `+`, `-`, `*`, `/` et `%`, de la division entière et de la division flottante, des priorités opératoires, des comparaisons, des opérateurs logiques `&&`, `||`, `!`, ainsi que des notions d'expression et d'instruction.
+- Environnement utilisé : Rust Playground.
+- **Exercice 1 — Calculatrice :** validé. Calculs avec `17` et `5` : addition `22`, soustraction `12`, multiplication `85`, division entière `3` et reste `2`. L'utilisateur a correctement expliqué que la division entre entiers supprime la partie décimale.
+- **Exercice 2 — Conditions et comparaisons :** validé au niveau des compétences visées. La condition composée avec `&&` et l'inversion booléenne avec `!` ont été codées ; la différence entre ET (`&&`) et OU (`||`) a été expliquée correctement. Une erreur de syntaxe dans l'expression de l'inversion et une affectation de condition ont été corrigées pendant l'accompagnement.
+- **Exercice 3 — Calcul du prix :** validé après revue et correction de présentation du code. Calculs attendus : prix avant réduction `50.0`, réduction `5.0`, prix final `45.0`, comparaison `45.0 > 40.0` donnant `true`. L'utilisateur a correctement distingué l'opérateur de comparaison `>` de l'opérateur de soustraction `-`.
+- **Bilan : Jour 003 validé.** Les priorités opératoires et la distinction entre expressions et instructions restent à consolider lors des prochaines séances.
+- Prochaine séance : Jour 004 — Conditions (`if`, `else if`, `else`).
