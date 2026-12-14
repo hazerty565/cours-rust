@@ -106,6 +106,14 @@ Les exercices sont dimensionnés pour tenir dans la séance ou être terminés e
 
 **Projet :** mini-superviseur modulaire inspiré d'OpenVisor, avec un composant embarqué, un protocole de messages et une interface de supervision.
 
+## Évaluations et QCM
+
+Un QCM court est prévu à la fin de chaque phase. Il peut aussi être ajouté à la fin d'une grande partie cohérente du programme lorsqu'il y a suffisamment de notions à vérifier. Il n'y a pas de QCM systématique à la fin de chaque cours quotidien, en particulier au début de la formation.
+
+Le QCM sert à vérifier la compréhension des notions : vocabulaire, règles du langage, lecture de code, prédiction du résultat et compréhension d'erreurs simples. Il est réalisé sans aide dans un premier temps, puis chaque réponse est corrigée et expliquée. Les notions mal comprises donnent lieu à une reprise ciblée ou à des exercices supplémentaires.
+
+Le QCM complète l'évaluation pratique ; il ne la remplace jamais. La validation d'une phase repose sur l'ensemble des éléments : compréhension, exercices, QCM et réalisation du projet de fin de phase. Un bon score au QCM ne suffit donc pas à valider une compétence qui n'est pas démontrée en programmation.
+
 ## Règles d'adaptation
 - Une phase peut durer plus longtemps si les acquis ne sont pas solides.
 - Les projets sont découpés en étapes correspondant aux notions déjà étudiées.
