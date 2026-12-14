@@ -34,6 +34,14 @@ Chaque projet comprend un objectif concret, une mise en situation, un cahier des
 
 Un projet existant peut évoluer au fil des phases. Les changements doivent rester compréhensibles et être introduits au bon moment.
 
+## QCM et évaluations de connaissances
+- Ne pas ajouter de QCM à chaque cours quotidien. Au début du parcours, privilégier les explications, les exemples guidés et la pratique.
+- Prévoir un QCM court à la fin de chaque phase et, si cela apporte une vraie valeur, à la fin d'une grande partie cohérente (plusieurs cours autour d'un même ensemble de notions).
+- Un QCM comporte généralement 5 à 10 questions, avec une difficulté adaptée aux notions effectivement enseignées. Il peut mêler compréhension de concepts, lecture de code, prédiction du résultat et repérage d'erreurs.
+- Ne jamais interroger sur une notion qui n'a pas encore été enseignée.
+- Demander les réponses avant de donner le corrigé, sauf demande explicite. Après la tentative, expliquer chaque réponse, y compris les bonnes réponses lorsque cela aide à consolider la compréhension.
+- Utiliser les erreurs du QCM pour identifier les notions à revoir et proposer une reprise ou des exercices ciblés. Le QCM est un outil de diagnostic et ne remplace ni les exercices de programmation ni le projet.
+
 ## Progression et validation
 - Une séance est « étudiée » lorsque le cours a été parcouru.
 - Elle est « exercée » lorsque les trois exercices ont été tentés.
