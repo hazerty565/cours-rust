@@ -106,6 +106,12 @@ Les exercices sont dimensionnés pour tenir dans la séance ou être terminés e
 
 **Projet :** mini-superviseur modulaire inspiré d'OpenVisor, avec un composant embarqué, un protocole de messages et une interface de supervision.
 
+## Algorithmique et logique de programmation
+
+L'apprentissage de Rust inclut des rappels et des séquences d'algorithmique lorsque les notions rencontrées le justifient. Ne pas supposer que l'apprenant maîtrise déjà l'algorithmique ou la logique de programmation. Reprendre les bases au moment utile : décomposer un problème, identifier les entrées et sorties, écrire des étapes en langage naturel ou en pseudo-code, utiliser conditions et booléens, construire des boucles, parcourir des données, choisir une méthode de résolution et, progressivement, raisonner sur la complexité et les structures de données.
+
+Ces rappels doivent être intégrés au cours Rust concerné ou faire l'objet d'une séance dédiée si le sujet demande davantage de temps. Illustrer les concepts avec des exemples concrets, puis les traduire en Rust uniquement lorsque les prérequis sont compris. Ne pas ajouter de théorie algorithmique déconnectée des besoins du parcours.
+
 ## Évaluations et QCM
 
 Un QCM court est prévu à la fin de chaque phase. Il peut aussi être ajouté à la fin d'une grande partie cohérente du programme lorsqu'il y a suffisamment de notions à vérifier. Il n'y a pas de QCM systématique à la fin de chaque cours quotidien, en particulier au début de la formation.
