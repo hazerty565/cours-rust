@@ -34,6 +34,14 @@ Chaque projet comprend un objectif concret, une mise en situation, un cahier des
 
 Un projet existant peut évoluer au fil des phases. Les changements doivent rester compréhensibles et être introduits au bon moment.
 
+## Algorithmique et logique de programmation
+- Évaluer au fil des cours si une notion d'algorithmique ou de logique est nécessaire pour comprendre ou résoudre les exercices.
+- Ne pas présumer que l'apprenant maîtrise l'algorithmique. Expliquer les notions nécessaires avant de demander de les appliquer en Rust.
+- Apprendre à analyser un problème, identifier entrées/sorties et contraintes, décomposer la solution, rédiger un pseudo-code simple, puis traduire les étapes en Rust.
+- Revoir progressivement conditions, booléens, boucles, parcours, recherche, tri, structures de données et complexité, au moment où ces sujets deviennent utiles.
+- Si un rappel important ne tient pas dans le cours prévu, le découper en une ou plusieurs séances dédiées. Adapter les exercices pour ne mobiliser que des notions déjà enseignées.
+- Relier systématiquement l'algorithmique à des problèmes concrets et au code Rust du parcours.
+
 ## QCM et évaluations de connaissances
 - Ne pas ajouter de QCM à chaque cours quotidien. Au début du parcours, privilégier les explications, les exemples guidés et la pratique.
 - Prévoir un QCM court à la fin de chaque phase et, si cela apporte une vraie valeur, à la fin d'une grande partie cohérente (plusieurs cours autour d'un même ensemble de notions).
