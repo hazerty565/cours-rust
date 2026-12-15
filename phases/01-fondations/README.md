@@ -1,6 +1,6 @@
 # Phase 1 — Fondations
 
-La phase contient les sept premières séances du parcours.
+La phase contient les premières séances du parcours.
 
 | Jour | Sujet | Cours | Exercices | Correction |
 |---|---|---|---|---|
@@ -10,8 +10,8 @@ La phase contient les sept premières séances du parcours.
 | 004 | Conditions | [Cours](cours/jour-004.md) | [Énoncés](exercices/jour-004-exercices.md) | [Correction](corrections/jour-004-correction.md) |
 | 005 | Boucles | [Cours](cours/jour-005.md) | [Énoncés](exercices/jour-005-exercices.md) | [Correction](corrections/jour-005-correction.md) |
 | 006 | Tableaux et vecteurs | [Cours](cours/jour-006.md) | [Énoncés](exercices/jour-006-exercices.md) | [Correction](corrections/jour-006-correction.md) |
-| 007 | Chaînes de caractères | [Cours](cours/jour-007.md) | [Énoncés](exercices/jour-007-exercices.md) | [Correction en attente](corrections/jour-007-correction.md) |
+| 007 | Chaînes de caractères | [Cours](cours/jour-007.md) | [Énoncés](exercices/jour-007-exercices.md) | [Correction](corrections/jour-007-correction.md) |
 
-**Progression :** les Jours 001 à 006 sont consignés comme validés dans le journal. Le Jour 007 est préparé ; sa validation dépendra du cours, des tentatives et de la correction.
+**Progression :** les Jours 001 à 007 sont validés et consignés dans le journal. Le Jour 007 a été validé le 15 décembre 2026 après la réalisation des trois exercices et un mini-QCM réussi (3/3).
 
 Voir aussi le [programme général](../../docs/PROGRAMME.md), la [progression](../../docs/PROGRESSION.md) et les [conventions pédagogiques](../../docs/CONVENTIONS.md).
