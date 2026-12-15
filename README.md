@@ -10,6 +10,13 @@ Formation progressive en Rust, du niveau débutant à l'autonomie sur des projet
 - Comprendre le langage et son écosystème, pas seulement recopier des exemples.
 
 ## Organisation
+
+Chaque journée de formation est répartie en trois fichiers distincts : cours, énoncés des exercices et correction. Pour la Phase 1 :
+- [Cours Jours 001 à 007](phases/01-fondations/cours/)
+- [Exercices Jours 001 à 007](phases/01-fondations/exercices/)
+- [Corrections Jours 001 à 007](phases/01-fondations/corrections/)
+
+Les exercices ne sont proposés qu'après une pause explicite pour les questions à la fin du cours.
 - [Programme des phases](docs/PROGRAMME.md)
 - [Progression personnelle](docs/PROGRESSION.md)
 - [Conventions pédagogiques](docs/CONVENTIONS.md)
