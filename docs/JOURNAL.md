@@ -45,7 +45,7 @@ Ce journal conserve les séances réellement suivies et les décisions pédagogi
 - **Exercice 1 — Seuil de température :** validé. Utilisation de `if temperature > 30` avec un `else` pour afficher un état selon le seuil.
 - **Exercice 2 — Diagnostic de supervision :** validé. L'utilisateur a construit une condition regroupant surchauffe ou surpression avec `||`, puis un test de défaut d'alimentation avec `!alimentation_ok`, et un état normal par défaut.
 - **Exercice 3 — État d'un système industriel :** validé après plusieurs itérations. Règles finales : arrêt d'urgence si température supérieure à 90 ou pression supérieure à 8 ; batterie faible si moteur actif et batterie inférieure ou égale à 20 ; attention température si température supérieure à 70 ; sinon système normal.
-- Découverte importante : une structure `if / else if / else` peut être utilisée comme expression et produire une valeur. Cette valeur a été affectée à `etat_systeme`, puis affichée avec `println!("{}"`, `etat_systeme`).
+- Découverte importante : une structure `if / else if / else` peut être utilisée comme expression et produire une valeur. Cette valeur a été affectée à `etat_systeme`, puis affichée avec `println!`.
 - Une confusion initiale entre `println!` (macro d'affichage) et une expression qui retourne une valeur a été corrigée. Les branches de l'expression conditionnelle ont été remplacées par des chaînes de caractères littérales compatibles.
 - **Bilan : Jour 004 validé.**
 
@@ -71,14 +71,22 @@ Ce journal conserve les séances réellement suivies et les décisions pédagogi
 - **Bilan : Jour 006 validé — trois exercices réussis, avec expérimentations complémentaires autonomes.**
 - Prochaine séance : Jour 007 — Chaînes de caractères (`String` et `&str`).
 
-Les prochaines entrées préciseront le numéro du cours, les exercices tentés, les points à revoir et les validations obtenues.
+## 15 décembre 2026 — Jour 007 : Chaînes de caractères (`String` et `&str`)
+- Étude de `String` (chaîne possédée, modifiable et allouée dynamiquement) et de `&str` (vue empruntée sur du texte), de la conversion avec `String::from()` et `.to_string()`, de `push()`, `push_str()`, `.len()`, `.contains()`, des emprunts `&` et `&mut`, des slices `&[String]` et du parcours de `Vec<String>`.
+- **Exercice 1 — Manipuler une chaîne :** validé. Création d'une `String` mutable, ajout de texte avec `push_str()`, affichage de sa longueur et recherche avec `.contains()`. Distinction entre `push(char)` et `push_str(&str)` comprise.
+- **Exercice 2 — Fonctions et emprunts :** validé. Fonction de lecture recevant `&str`, fonction de modification recevant `&mut String`. L'utilisateur a compris que l'emprunt permet de conserver la propriété de la chaîne et que les emprunts immuable et mutable ont lieu successivement.
+- **Exercice 3 — Mini gestionnaire de messages :** validé. Création d'un `Vec<String>`, affichage avec `&[String]` et `.iter().enumerate()`, recherche d'un mot-clé avec une boucle `for`, `if` et `return true`, puis ajout d'un message avec `&mut Vec<String>`, `push()` et `.to_string()`. Le programme final ajoute « Développement système avec Rust », affiche les quatre messages et recherche « Rust » avec succès.
+- **Difficultés observées :** l'exercice 3 a nécessité plusieurs corrections guidées. Pour la recherche, l'utilisateur évaluait d'abord `.contains()` sans utiliser son résultat, puis retournait `true` dès le premier élément sans vérifier la condition. Après explication du rôle de `if` et du retour anticipé, il a écrit seul une boucle correcte. Pour l'ajout, il a identifié `.push()` mais a dû corriger le placement de `.to_string()`, utiliser le paramètre `message` au lieu d'une chaîne codée en dur, déclarer le vecteur avec `mut` et transmettre les deux arguments attendus.
+- **Comparaison complémentaire :** la recherche a aussi été présentée avec `.iter().any(|message| message.contains(mot_cle))`. L'utilisateur a demandé à la réécrire avec une boucle `for`, ce qu'il a réussi après accompagnement.
+- **Consolidation :** mini-QCM final réussi avec 3 réponses correctes sur 3, portant sur `&[String]`, la portée de `return true` et la nécessité de `mut` pour modifier le vecteur.
+- **Bilan : Jour 007 validé — trois exercices réussis.** La séance a demandé un guidage plus progressif ; les notions ont été intégrées dans le programme final. À réactiver dans les prochaines séances : ownership et emprunts, `String` / `&str`, mutabilité, slices et méthodes d'itérateurs.
+- Prochaine séance : Jour 008, conformément au programme de la Phase 1.
 
-
-## 15 décembre 2026 — Synchronisation documentaire du dépôt
+## Synchronisation documentaire du dépôt — 15 décembre 2026
 - Reconstitution et mise en cohérence des ressources de la Phase 1 à partir des séances réellement consignées dans ce journal.
 - Ajout des cours des Jours 003 à 007 et des fichiers d'énoncés séparés pour les Jours 001 à 007.
 - Ajout des corrections des Jours 003 à 006 à partir des résultats consignés ; les exemples de code sont identifiés comme solutions de référence lorsqu'ils ne reproduisent pas mot pour mot les tentatives originales.
 - Conservation des corrections existantes des Jours 001 et 002.
-- Jour 007 : cours et exercices préparés sur `String` et `&str`. La correction reste en attente des tentatives ; aucune validation n'est attribuée à ce jour sur la base des seules ressources rédigées.
-- Réorganisation des conventions : le cours, les énoncés et les corrections sont désormais trois fichiers distincts. Chaque cours se termine par une pause obligatoire demandant si l'apprenant a des questions avant de présenter les exercices.
+- Le Jour 007 est désormais documenté et validé après réalisation des trois exercices ; sa correction complète est disponible dans `phases/01-fondations/corrections/jour-007-correction.md`.
+- Réorganisation des conventions : le cours, les énoncés et les corrections sont trois fichiers distincts. Chaque cours se termine par une pause obligatoire demandant si l'apprenant a des questions avant de présenter les exercices.
 - Les exemples en langage naturel et le pseudo-code sont privilégiés lorsqu'ils facilitent la compréhension, notamment pour expliquer `for` et `while`.
