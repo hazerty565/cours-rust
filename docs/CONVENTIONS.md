@@ -15,16 +15,25 @@ Structure attendue :
 3. Durée estimée.
 4. Cours détaillé correspondant à 10–15 minutes de lecture.
 5. Exemples Rust commentés et explication ligne par ligne lorsque nécessaire.
-6. Erreurs fréquentes et messages du compilateur à savoir lire.
-7. Trois exercices sans solution immédiate.
-8. Environnement conseillé : Playground, Cargo local ou matériel.
-9. Critères de réussite et compétences à démontrer.
+6. Exemples en langage naturel lorsque cela facilite la compréhension : situation concrète, étapes décrites avec des mots simples, puis éventuellement pseudo-code et traduction en Rust.
+7. Erreurs fréquentes et messages du compilateur à savoir lire.
+8. Trois exercices sans solution immédiate, présentés uniquement après une pause dédiée aux questions.
+9. Environnement conseillé : Playground, Cargo local ou matériel.
+10. Critères de réussite et compétences à démontrer.
+
+## Transition entre le cours et les exercices
+- Ne jamais enchaîner automatiquement le cours et les exercices.
+- À la fin de chaque cours, s'arrêter et demander explicitement à l'apprenant s'il a des questions ou souhaite revoir un point.
+- Répondre aux questions et approfondir les notions nécessaires avant de proposer les exercices.
+- Si l'apprenant n'a pas de question et se sent prêt, présenter ensuite les trois exercices.
+- L'apprenant peut demander des exemples supplémentaires, notamment en langage naturel, avant de commencer.
 
 ## Exercices
 - **Simple :** vérifier une seule notion.
 - **Moyen :** combiner plusieurs notions déjà vues.
 - **Difficile :** résoudre un problème plus ouvert, avec réflexion sur la conception.
 - Les consignes doivent être testables et préciser les entrées/sorties attendues.
+- Lorsque cela aide, présenter d'abord le problème en langage naturel : contexte, objectif et étapes de raisonnement, avant de demander une traduction en Rust.
 - Ne pas introduire une notion indispensable qui n'a pas encore été enseignée.
 - Les corrections sont conservées séparément dans corrections/ ou dans un fichier de solution clairement identifié.
 - Ne pas publier la correction avant que l'apprenant ait tenté l'exercice, sauf demande explicite.
