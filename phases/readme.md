@@ -1,7 +1,9 @@
 # Phases de formation
 
-Chaque phase contient ses cours, exercices, corrections, évaluations et son projet de fin de phase.
+Chaque phase contient ses cours, exercices et corrections dans des dossiers séparés, ainsi que les évaluations et le projet de fin de phase.
 
-Consulter le [programme complet](../docs/PROGRAMME.md) et les [conventions pédagogiques](../docs/CONVENTIONS.md).
+- [Phase 1 — Fondations : Jours 001 à 007](01-fondations/README.md)
 
-Les dossiers de phase seront créés au fur et à mesure, afin de ne pas générer à l'avance des cours qui pourraient évoluer avec la progression réelle.
+Consulter le [programme complet](../docs/PROGRAMME.md), la [progression personnelle](../docs/PROGRESSION.md) et les [conventions pédagogiques](../docs/CONVENTIONS.md).
+
+Les cours futurs sont ajoutés au fur et à mesure de la progression réelle, plutôt que rédigés artificiellement à l'avance.
