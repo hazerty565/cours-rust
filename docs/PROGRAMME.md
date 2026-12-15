@@ -8,14 +8,15 @@ Ce calendrier est un cadre, pas une course. Si une notion fondamentale n'est pas
 ## Structure d'une séance
 - 10 à 15 minutes de cours : explications progressives, vocabulaire, exemples commentés.
 - Ajouter, lorsque cela facilite la compréhension, des exemples en langage naturel décrivant une situation et les étapes de raisonnement avant leur traduction éventuelle en pseudo-code ou en Rust.
-- À la fin du cours, faire une pause et demander explicitement si l'apprenant a des questions ou souhaite approfondir un point.
+- À la fin du cours, arrêter le déroulement et demander explicitement si l'apprenant a des questions ou souhaite approfondir un point.
 - Répondre aux questions et fournir des explications ou exemples complémentaires si nécessaire. Ne présenter les exercices qu'après cette étape, lorsque l'apprenant indique être prêt.
-- Exercice 1 simple : vérifier la notion du jour.
-- Exercice 2 moyen : combiner plusieurs notions déjà vues.
-- Exercice 3 difficile : résoudre un problème plus ouvert.
-- Correction après tentative : comprendre les erreurs, améliorer le code et noter les acquis.
+- Proposer exactement trois exercices : simple (notion du jour), moyen (combinaison de notions déjà vues), difficile (problème plus ouvert).
+- Corriger après les tentatives : comprendre les erreurs, améliorer le code et noter les acquis.
 
 Les exercices sont dimensionnés pour tenir dans la séance ou être terminés en plusieurs petites sessions. Les solutions ne sont pas données avant la tentative, sauf demande explicite.
+
+## Organisation documentaire d'une séance
+Chaque journée est conservée dans trois fichiers séparés : le cours dans `cours/`, les énoncés dans `exercices/` et la correction dans `corrections/`. Le cours ne doit pas intégrer les énoncés détaillés ni les solutions. Cette séparation permet de ne montrer les exercices qu'après la pause questions et de ne pas exposer les corrections avant les tentatives.
 
 ## Les phases
 | Phase | Période indicative | Contenu principal | Projet de fin de phase |
