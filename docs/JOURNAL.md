@@ -19,8 +19,6 @@ Ce journal conserve les séances réellement suivies et les décisions pédagogi
 - **Bilan : Jour 001 validé.**
 - Prochaine séance : Jour 002 — Variables et types de données.
 
-Les prochaines entrées préciseront le numéro du cours, les exercices tentés, les points à revoir et les validations obtenues.
-
 ## 14 décembre 2026 — Jour 002 : Variables et types de données
 - Étude de la déclaration avec `let`, de l'immuabilité par défaut et de la mutabilité avec `mut`.
 - Présentation des types entiers (`u8`, `i32` et familles associées), flottants (`f32`, `f64`), booléens (`bool`) et caractères (`char`), ainsi que des constantes (`const`).
@@ -39,7 +37,6 @@ Les prochaines entrées préciseront le numéro du cours, les exercices tentés,
 - **Exercice 2 — Conditions et comparaisons :** validé au niveau des compétences visées. La condition composée avec `&&` et l'inversion booléenne avec `!` ont été codées ; la différence entre ET (`&&`) et OU (`||`) a été expliquée correctement. Une erreur de syntaxe dans l'expression de l'inversion et une affectation de condition ont été corrigées pendant l'accompagnement.
 - **Exercice 3 — Calcul du prix :** validé après revue et correction de présentation du code. Calculs attendus : prix avant réduction `50.0`, réduction `5.0`, prix final `45.0`, comparaison `45.0 > 40.0` donnant `true`. L'utilisateur a correctement distingué l'opérateur de comparaison `>` de l'opérateur de soustraction `-`.
 - **Bilan : Jour 003 validé.** Les priorités opératoires et la distinction entre expressions et instructions restent à consolider lors des prochaines séances.
-- Prochaine séance : Jour 004 — Conditions (`if`, `else if`, `else`).
 
 ## 14 décembre 2026 — Jour 004 : Conditions (`if`, `else if`, `else`)
 - Étude des branchements conditionnels avec `if`, `else if` et `else`, de l'enchaînement de plusieurs cas, de l'ordre des conditions et de la combinaison de critères avec `&&` et `||`.
@@ -48,10 +45,9 @@ Les prochaines entrées préciseront le numéro du cours, les exercices tentés,
 - **Exercice 1 — Seuil de température :** validé. Utilisation de `if temperature > 30` avec un `else` pour afficher un état selon le seuil.
 - **Exercice 2 — Diagnostic de supervision :** validé. L'utilisateur a construit une condition regroupant surchauffe ou surpression avec `||`, puis un test de défaut d'alimentation avec `!alimentation_ok`, et un état normal par défaut.
 - **Exercice 3 — État d'un système industriel :** validé après plusieurs itérations. Règles finales : arrêt d'urgence si température supérieure à 90 ou pression supérieure à 8 ; batterie faible si moteur actif et batterie inférieure ou égale à 20 ; attention température si température supérieure à 70 ; sinon système normal.
-- Découverte importante : une structure `if / else if / else` peut être utilisée comme expression et produire une valeur. Cette valeur a été affectée à `etat_systeme`, puis affichée avec `println!("{}", etat_systeme)`.
+- Découverte importante : une structure `if / else if / else` peut être utilisée comme expression et produire une valeur. Cette valeur a été affectée à `etat_systeme`, puis affichée avec `println!("{}"`, `etat_systeme`).
 - Une confusion initiale entre `println!` (macro d'affichage) et une expression qui retourne une valeur a été corrigée. Les branches de l'expression conditionnelle ont été remplacées par des chaînes de caractères littérales compatibles.
 - **Bilan : Jour 004 validé.**
-- Prochaine séance : Jour 005 — Les boucles (`loop`, `while`, `for`).
 
 ## 15 décembre 2026 — Jour 005 : Les boucles
 - Étude de `loop`, `while`, `for`, des intervalles `..` et `..=`, et des instructions `break` et `continue`.
@@ -61,4 +57,18 @@ Les prochaines entrées préciseront le numéro du cours, les exercices tentés,
 - **Exercice 3 — Contrôle de production :** boucle `loop` avec rejet de la pièce 4 et arrêt d'urgence à la pièce 8. Plusieurs itérations ont été nécessaires pour comprendre l'ordre des instructions. Première difficulté : le message de traitement était affiché avant le contrôle de défaut ; il fallait tester la pièce 4 avant l'affichage et utiliser `continue` pour ignorer le reste de cette itération. Deuxième difficulté : le contrôle d'arrêt d'urgence devait être placé avant l'affichage du traitement de la pièce 8. L'utilisateur a demandé une explication supplémentaire, puis a réussi à réorganiser seul son code.
 - Compréhension vérifiée : `continue` n'arrête pas la boucle ; il saute le reste de l'itération actuelle et passe à la suivante. `break` quitte immédiatement la boucle.
 - **Bilan : Jour 005 validé.** Difficulté principale à consolider : anticiper l'ordre d'exécution et placer les contrôles avant les actions qu'ils doivent empêcher. La syntaxe de `loop`, `while`, `for`, `break` et `continue` est désormais mise en pratique.
-- Prochaine séance : Jour 006 — Les tableaux et les collections (`arrays` et `Vec`).
+
+## 15 décembre 2026 — Jour 006 : Tableaux (`array`) et collections (`Vec`)
+- Étude des tableaux de taille fixe et des vecteurs dynamiques : déclaration, indexation à partir de zéro, `len()`, parcours avec `for`, modification d'un tableau mutable, création d'un `Vec`, ajout avec `push()` et suppression avec `pop()`.
+- Exemples contextualisés avec les températures de capteurs et les huit slots matériels d'OpenVisor.
+- **Exercice 1 — Températures :** validé. L'utilisateur a affiché la troisième température avec `temperatures[2]`, obtenu le nombre de mesures avec `len()` et parcouru le tableau avec `for`.
+- **Exercice 2 — Modification d'un tableau :** validé. L'utilisateur a déclaré le tableau avec `mut`, modifié les indices 0 et 2, puis affiché toutes les températures. Petite amélioration de lisibilité proposée : employer `temperature` au singulier comme variable de boucle plutôt que réutiliser `temperatures`.
+- **Exercice 3 — Cartes détectées :** validé. L'utilisateur a créé `vec![1, 2, 5]`, ajouté les slots 6 et 8 avec `push()`, affiché `len()` et parcouru les cartes avec `for`.
+- **Expérimentations complémentaires :** l'utilisateur a construit une boucle `for slot in 6..=8` qui ajoute plusieurs éléments avec `push()`. Il a testé `pop()` (retrait du dernier élément), puis `remove(4)` pour supprimer l'élément situé à l'indice 4 (dans son exemple, la valeur/slot 7). Il a ensuite utilisé `insert(2, 3)` et `insert(3, 4)` pour reconstruire une liste ordonnée. Résultat final de l'expérimentation : `[1, 2, 3, 4, 5, 6, 8]`.
+- **Questions et notions clarifiées :** `insert(index, valeur)` insère à l'indice indiqué et décale les éléments suivants ; `vec[index] = valeur` remplace sans insérer ; `pop()` retire uniquement le dernier élément ; `remove(index)` retire l'élément à un indice précis. L'utilisateur a d'abord répondu trop rapidement à une question sur `insert(1, 99)`, puis a corrigé son raisonnement après rappel que les indices commencent à zéro.
+- **Application OpenVisor :** compréhension acquise du fait que les huit slots physiques sont fixes, même si certains sont vides. Un tableau de huit positions est un modèle pertinent pour conserver l'identité physique des slots. Un `Vec` peut représenter une liste variable de cartes détectées, mais son indice ne doit pas être confondu avec le numéro physique du slot. `Option` (`Some` / `None`) a été aperçu comme solution possible pour représenter un slot occupé ou vide ; ce sujet reste à étudier formellement.
+- **Points à consolider :** prendre le temps de lire l'indice demandé ; distinguer position dans le vecteur et numéro de slot matériel ; bien choisir entre `pop()` et `remove()` selon l'élément à supprimer. L'utilisateur a compris ces distinctions au fil des exemples.
+- **Bilan : Jour 006 validé — trois exercices réussis, avec expérimentations complémentaires autonomes.**
+- Prochaine séance : Jour 007 — Chaînes de caractères (`String` et `&str`).
+
+Les prochaines entrées préciseront le numéro du cours, les exercices tentés, les points à revoir et les validations obtenues.
