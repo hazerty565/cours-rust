@@ -15,7 +15,7 @@ Structure attendue :
 3. Durée estimée.
 4. Cours détaillé correspondant à 10–15 minutes de lecture.
 5. Exemples Rust commentés et explication ligne par ligne lorsque nécessaire.
-6. Exemples en langage naturel lorsque cela facilite la compréhension : situation concrète, étapes décrites avec des mots simples, puis éventuellement pseudo-code et traduction en Rust.
+6. Exemples en langage naturel lorsque cela facilite la compréhension : situation concrète, étapes décrites avec des mots simples, puis éventuellement pseudo-code et traduction en Rust. Par exemple, expliquer `for` par « Pour chaque valeur de 1 à 10, répéter l'action » et `while` par « Tant que la condition reste vraie, répéter l'action » avant de montrer le code Rust.
 7. Erreurs fréquentes et messages du compilateur à savoir lire.
 8. Trois exercices sans solution immédiate, présentés uniquement après une pause dédiée aux questions.
 9. Environnement conseillé : Playground, Cargo local ou matériel.
