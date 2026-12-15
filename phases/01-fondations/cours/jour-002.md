@@ -223,4 +223,18 @@ La séance est validée lorsque l'apprenant sait :
 - choisir et annoter les types de base abordés ;
 - reconnaître une incompatibilité de type lors d'une affectation ;
 - afficher les valeurs avec `println!` et `{}` ;
+- distinguer une variable d'une constante.## Pause avant les exercices
+
+Les trois énoncés sont conservés séparément dans `../exercices/jour-002-exercices.md`.
+
+**Pause obligatoire :** as-tu des questions sur les notions de ce cours ? Souhaites-tu une explication ou un exemple supplémentaire ? Les exercices ne seront proposés qu'après cette étape, lorsque tu seras prêt.
+
+## Critères de validation du cours
+
+La séance est validée lorsque l'apprenant sait :
+- déclarer des variables avec `let` ;
+- expliquer l'immuabilité par défaut et utiliser `mut` ;
+- choisir et annoter les types de base abordés ;
+- reconnaître une incompatibilité de type lors d'une affectation ;
+- afficher les valeurs avec `println!` et `{}` ;
 - distinguer une variable d'une constante.
