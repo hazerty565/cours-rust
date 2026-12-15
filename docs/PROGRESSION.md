@@ -8,6 +8,7 @@ Dernière mise à jour : 15 décembre 2026
 - **Phase actuelle :** Phase 1 — Fondations.
 - **Dernier cours validé :** Jour 006 — Les tableaux et les collections (arrays et Vec).
 - **Prochain cours :** Jour 007 — Chaînes de caractères (`String` et `&str`).
+- **Contenu du Jour 007 :** cours et énoncés rédigés ; correction en attente des tentatives. Le cours n'est pas marqué comme validé.
 - **Statut global :** formation en cours ; six cours validés.
 
 ## Phases
@@ -31,6 +32,7 @@ Dernière mise à jour : 15 décembre 2026
 | Jour 004 | Conditions (`if`, `else if`, `else`) | Validé |
 | Jour 005 | Boucles (`loop`, `while`, `for`, `break`, `continue`) | Validé |
 | Jour 006 | Tableaux (`array`) et collections (`Vec`) | Validé |
+| Jour 007 | Chaînes de caractères (`String` et `&str`) | Préparé — à étudier / exercer |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
