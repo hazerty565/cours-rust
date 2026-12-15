@@ -42,7 +42,7 @@ Les prochaines entrées préciseront le numéro du cours, les exercices tentés,
 - Prochaine séance : Jour 004 — Conditions (`if`, `else if`, `else`).
 
 ## 14 décembre 2026 — Jour 004 : Conditions (`if`, `else if`, `else`)
-- Étude des branchements conditionnels avec `if`, `else if` et `else), de l'enchaînement de plusieurs cas, de l'ordre des conditions et de la combinaison de critères avec `&&` et `||`.
+- Étude des branchements conditionnels avec `if`, `else if` et `else`, de l'enchaînement de plusieurs cas, de l'ordre des conditions et de la combinaison de critères avec `&&` et `||`.
 - Distinction travaillée entre plusieurs `if` indépendants, qui peuvent tous exécuter leur bloc, et une chaîne `if / else if / else`, dans laquelle seule la première branche vraie est exécutée.
 - Rappel de la négation booléenne avec `!` et de la comparaison avec `false`.
 - **Exercice 1 — Seuil de température :** validé. Utilisation de `if temperature > 30` avec un `else` pour afficher un état selon le seuil.
@@ -53,3 +53,12 @@ Les prochaines entrées préciseront le numéro du cours, les exercices tentés,
 - **Bilan : Jour 004 validé.**
 - Prochaine séance : Jour 005 — Les boucles (`loop`, `while`, `for`).
 
+## 15 décembre 2026 — Jour 005 : Les boucles
+- Étude de `loop`, `while`, `for`, des intervalles `..` et `..=`, et des instructions `break` et `continue`.
+- Environnement utilisé : Rust Playground.
+- **Exercice 1 — Compteur de 1 à 10 :** première tentative avec `1..10`, qui exclut 10. L'utilisateur a corrigé en `1..=10`. Il a ensuite expliqué correctement, avec ses propres mots, que `1..10` parcourt de 1 à 9 tandis que `1..=10` inclut 10. Exercice validé.
+- **Exercice 2 — Surveillance de température :** boucle `while` démarrant à 60 °C et augmentant de 5 °C à chaque passage. La boucle et sa condition étaient correctes dès la première tentative. Le message final `ALERTE : température maximale atteinte` avait été oublié, puis ajouté après la boucle. Exercice validé.
+- **Exercice 3 — Contrôle de production :** boucle `loop` avec rejet de la pièce 4 et arrêt d'urgence à la pièce 8. Plusieurs itérations ont été nécessaires pour comprendre l'ordre des instructions. Première difficulté : le message de traitement était affiché avant le contrôle de défaut ; il fallait tester la pièce 4 avant l'affichage et utiliser `continue` pour ignorer le reste de cette itération. Deuxième difficulté : le contrôle d'arrêt d'urgence devait être placé avant l'affichage du traitement de la pièce 8. L'utilisateur a demandé une explication supplémentaire, puis a réussi à réorganiser seul son code.
+- Compréhension vérifiée : `continue` n'arrête pas la boucle ; il saute le reste de l'itération actuelle et passe à la suivante. `break` quitte immédiatement la boucle.
+- **Bilan : Jour 005 validé.** Difficulté principale à consolider : anticiper l'ordre d'exécution et placer les contrôles avant les actions qu'ils doivent empêcher. La syntaxe de `loop`, `while`, `for`, `break` et `continue` est désormais mise en pratique.
+- Prochaine séance : Jour 006 — Les tableaux et les collections (`arrays` et `Vec`).
