@@ -113,7 +113,7 @@ Les exercices sont dimensionnés pour tenir dans la séance ou être terminés e
 
 L'apprentissage de Rust inclut des rappels et des séquences d'algorithmique lorsque les notions rencontrées le justifient. Ne pas supposer que l'apprenant maîtrise déjà l'algorithmique ou la logique de programmation. Reprendre les bases au moment utile : décomposer un problème, identifier les entrées et sorties, écrire des étapes en langage naturel ou en pseudo-code, utiliser conditions et booléens, construire des boucles, parcourir des données, choisir une méthode de résolution et, progressivement, raisonner sur la complexité et les structures de données.
 
-Ces rappels doivent être intégrés au cours Rust concerné ou faire l'objet d'une séance dédiée si le sujet demande davantage de temps. Illustrer les concepts avec des exemples concrets, puis les traduire en Rust uniquement lorsque les prérequis sont compris. Ne pas ajouter de théorie algorithmique déconnectée des besoins du parcours.
+Ces rappels doivent être intégrés au cours Rust concerné ou faire l'objet d'une séance dédiée si le sujet demande davantage de temps. Illustrer les concepts avec des exemples concrets en langage naturel, puis éventuellement en pseudo-code, avant de les traduire en Rust uniquement lorsque les prérequis sont compris. Par exemple : « Pour chaque valeur de 1 à 10, répéter l'action » permet d'introduire l'idée d'une boucle `for` ; « Tant que la valeur cible n'est pas atteinte, continuer » permet d'expliquer le principe d'une boucle `while`. Ces formulations sont des aides à la compréhension, pas la syntaxe exacte du langage. Ne pas ajouter de théorie algorithmique déconnectée des besoins du parcours.
 
 ## Évaluations et QCM
 
