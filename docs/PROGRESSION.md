@@ -1,14 +1,14 @@
 # Progression personnelle
 
-Dernière mise à jour : 14 décembre 2026
+Dernière mise à jour : 15 décembre 2026
 
 ## État général
 - **Objectif :** autonomie avancée en Rust au 30 novembre 2027.
-- **Rythme visé :** 20 à 30 minutes par jour.
+- **Rythme visé :** 20 à 30 minutes par séance.
 - **Phase actuelle :** Phase 1 — Fondations.
-- **Dernier cours validé :** Jour 004 — Conditions (`if`, `else if`, `else`).
-- **Prochain cours :** Jour 005 — Les boucles (`loop`, `while`, `for`).
-- **Statut global :** formation en cours ; quatre cours validés.
+- **Dernier cours validé :** Jour 005 — Les boucles (`loop`, `while`, `for`).
+- **Prochain cours :** Jour 006 — Les tableaux et les collections (`arrays` et `Vec`).
+- **Statut global :** formation en cours ; cinq cours validés.
 
 ## Phases
 | Phase | Statut | Projet de fin de phase |
@@ -29,6 +29,7 @@ Dernière mise à jour : 14 décembre 2026
 | Jour 002 | Variables et types de données | Validé |
 | Jour 003 | Opérateurs et expressions | Validé |
 | Jour 004 | Conditions (`if`, `else if`, `else`) | Validé |
+| Jour 005 | Boucles (`loop`, `while`, `for`, `break`, `continue`) | Validé |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
@@ -48,15 +49,27 @@ Dernière mise à jour : 14 décembre 2026
 - Combiner plusieurs critères dans une condition avec `&&` (ET) et `||` (OU).
 - Utiliser une condition comme expression pour produire une valeur et l'affecter à une variable.
 - Comprendre que les différentes branches d'une expression `if` doivent produire des valeurs de types compatibles.
+- Utiliser une boucle `for` pour parcourir un intervalle de valeurs.
+- Distinguer l'intervalle exclusif `1..10` (de 1 à 9) de l'intervalle inclusif `1..=10` (de 1 à 10).
+- Utiliser une boucle `while` qui se répète tant qu'une condition est vraie et modifier une variable de contrôle avec `mut`.
+- Utiliser `loop` pour créer une boucle qui se poursuit jusqu'à une instruction d'interruption.
+- Utiliser `continue` pour interrompre l'itération actuelle et passer à la suivante.
+- Utiliser `break` pour quitter immédiatement une boucle.
+- Organiser des conditions dans une boucle pour traiter des cas particuliers avant le traitement normal.
 
 ## Compétences à revoir
 - Consolider les priorités opératoires et la distinction entre expressions et instructions (notamment l'effet du point-virgule sur la valeur renvoyée par un bloc).
-- Continuer à pratiquer la construction de conditions composées et l'ordre des priorités métier, notamment dans des cas de supervision industrielle.
+- Continuer à pratiquer la construction de conditions composées et l'ordre des conditions métier, notamment dans des cas de supervision industrielle.
 - Renforcer la distinction entre afficher une valeur avec `println!` et produire une valeur avec une expression `if`.
+- Revoir l'ordre d'exécution dans une boucle : les contrôles de rejet ou d'arrêt doivent être placés avant l'action normale lorsqu'ils doivent empêcher cette action.
+- Consolider la différence entre `continue` (sauter le reste de l'itération actuelle) et `break` (sortir de la boucle).
 
 Au Jour 002, une première affectation a révélé une incompatibilité entre `u8` et le littéral décimal `25.5`. La variable a été redéclarée en `f32`, puis l'exercice a été validé. Réutiliser les choix de types et la mutabilité dans les prochaines séances.
 
+Au Jour 005, l'utilisateur a correctement identifié la différence entre les intervalles `..` et `..=`. Dans l'exercice `while`, le message d'alerte demandé a d'abord été oublié, puis ajouté après la boucle. Dans l'exercice de production, plusieurs essais ont été nécessaires pour placer les contrôles dans le bon ordre : vérifier la pièce défectueuse avant l'affichage du traitement, puis vérifier l'arrêt d'urgence avant le traitement de la pièce concernée. Revoir cette logique avec de petits exemples lors des prochaines séances si nécessaire.
+
 ## Historique des validations
+- **15 décembre 2026 — Jour 005 validé :** trois exercices réalisés sur les boucles. Exercice 1 : parcours de 1 à 10 avec `for compteur in 1..=10`, validé après correction de la borne exclusive/inclusive. L'utilisateur a ensuite expliqué correctement la différence entre `1..10` et `1..=10`. Exercice 2 : surveillance d'une température avec `while`, départ à 60 °C et incrément de 5 °C ; le code était correct, mais le message d'alerte après la boucle avait été oublié dans la première tentative, puis ajouté. Exercice 3 : contrôle d'une ligne de production avec `loop`, `continue` et `break` ; l'utilisateur a compris que `continue` passe à l'itération suivante sans arrêter la boucle et que `break` quitte la boucle. Plusieurs corrections guidées ont été nécessaires pour ordonner les tests : rejeter la pièce 4 avant d'afficher son traitement, puis déclencher l'arrêt d'urgence à la pièce 8 avant son traitement. La version finale respecte le résultat attendu. Difficulté principale : raisonner sur l'ordre d'exécution et la portée de `continue`/ `break`, plutôt que sur la syntaxe des boucles. **Bilan : Jour 005 validé.**
 - **14 décembre 2026 — Jour 004 validé :** trois exercices réalisés sur les conditions. L'utilisateur a correctement utilisé `if` et `else`, puis construit une chaîne conditionnelle avec `else if`. Il a compris la différence entre plusieurs `if` indépendants (plusieurs blocs peuvent s'exécuter) et une chaîne `if / else if / else` (une seule branche est sélectionnée). Il a combiné des conditions avec `&&` et `||`, utilisé la négation booléenne `!`, et terminé un exercice de supervision avec les états arrêt d'urgence, batterie faible, attention température et système normal. L'expression conditionnelle a finalement été affectée à `etat_systeme`, puis affichée séparément avec `println!`. Point à consolider : distinguer une instruction d'affichage d'une expression qui produit une valeur.
 - **14 décembre 2026 — Jour 003 validé :** trois exercices réalisés sur les opérateurs arithmétiques, les comparaisons, les booléens et le calcul d'un prix avec réduction. La division entière (`17 / 5 == 3`) a été expliquée correctement. Les opérateurs `&&`, `||` et `!` ont été compris ; une correction de syntaxe a été accompagnée pour l'inversion booléenne et la déclaration des conditions. Le calcul du prix (50 €, réduction de 5 €, total de 45 €) et la comparaison au seuil de 40 € ont été correctement raisonnés. Priorités opératoires et distinction expression/instruction à consolider.
 - **14 décembre 2026 — Jour 001 validé :** trois exercices réalisés et corrigés. Le troisième exercice a été ajusté pour respecter l'ordre demandé des lignes.
