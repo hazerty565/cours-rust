@@ -3,77 +3,99 @@
 ## Langue et style
 - Cours, consignes et commentaires pédagogiques en français.
 - Conserver les noms techniques Rust en anglais et les définir lors de leur première apparition.
-- Explications simples, précises et progressives.
-- Ne pas supposer qu'une notion a été comprise parce qu'elle a été présentée.
+- Explications simples, précises et progressives ; ne jamais supposer qu'une notion est comprise parce qu'elle a été présentée.
+- Adapter la profondeur au niveau réel de l'apprenant et découper une séance si nécessaire.
 
-## Format d'un cours
-Chaque cours quotidien est un fichier Markdown nommé jour-NNN.md dans le dossier cours/ de sa phase.
+## Organisation des fichiers
+Chaque séance est séparée en trois artefacts :
+- Cours : `phases/NN-nom/cours/jour-NNN.md`.
+- Énoncé des exercices : `phases/NN-nom/exercices/jour-NNN-exercices.md`.
+- Correction : `phases/NN-nom/corrections/jour-NNN-correction.md`.
 
-Structure attendue :
+Le cours ne contient pas les énoncés complets ni les solutions. Il contient un lien vers le fichier d'exercices, mais ce lien ne doit être communiqué/ouvert qu'après la pause questions décrite ci-dessous. Le fichier de correction est indépendant et n'est enrichi qu'après les tentatives de l'apprenant.
+
+## Structure d'un cours
 1. Titre, numéro, phase et prérequis.
 2. Objectifs pédagogiques observables.
 3. Durée estimée.
-4. Cours détaillé correspondant à 10–15 minutes de lecture.
-5. Exemples Rust commentés et explication ligne par ligne lorsque nécessaire.
-6. Exemples en langage naturel lorsque cela facilite la compréhension : situation concrète, étapes décrites avec des mots simples, puis éventuellement pseudo-code et traduction en Rust. Par exemple, expliquer `for` par « Pour chaque valeur de 1 à 10, répéter l'action » et `while` par « Tant que la condition reste vraie, répéter l'action » avant de montrer le code Rust.
+4. Explications progressives, généralement 10 à 15 minutes de lecture.
+5. Exemples Rust commentés et explication ligne par ligne si nécessaire.
+6. Exemples en langage naturel dès qu'ils facilitent la compréhension : situation concrète, étapes avec des mots simples, puis pseudo-code éventuel et traduction en Rust.
 7. Erreurs fréquentes et messages du compilateur à savoir lire.
-8. Trois exercices sans solution immédiate, présentés uniquement après une pause dédiée aux questions.
-9. Environnement conseillé : Playground, Cargo local ou matériel.
-10. Critères de réussite et compétences à démontrer.
+8. Environnement conseillé : Playground, Cargo local ou matériel.
+9. Critères de réussite et compétences à démontrer.
+10. Une invitation explicite à poser des questions avant de passer aux exercices.
 
-## Transition entre le cours et les exercices
+## Pause obligatoire avant les exercices
 - Ne jamais enchaîner automatiquement le cours et les exercices.
-- À la fin de chaque cours, s'arrêter et demander explicitement à l'apprenant s'il a des questions ou souhaite revoir un point.
-- Répondre aux questions et approfondir les notions nécessaires avant de proposer les exercices.
-- Si l'apprenant n'a pas de question et se sent prêt, présenter ensuite les trois exercices.
-- L'apprenant peut demander des exemples supplémentaires, notamment en langage naturel, avant de commencer.
+- À la fin de chaque cours, s'arrêter et demander explicitement : « As-tu des questions ? Souhaites-tu que je réexplique un point ou que je donne un autre exemple ? »
+- Répondre aux questions et approfondir les notions nécessaires.
+- Ne présenter les exercices qu'après que l'apprenant indique qu'il n'a plus de question et qu'il est prêt.
+- Cette pause est une étape réelle du déroulement pédagogique, pas une simple phrase décorative à la fin du document.
+
+## Langage naturel, pseudo-code et code
+- Partir du raisonnement avant la syntaxe lorsque c'est utile.
+- Exemple `for` : « Pour chaque valeur de 1 à 10, répéter l'action. »
+- Exemple `while` : « Tant que la condition est vraie, répéter l'action. »
+- Exemple de pseudo-code :
+  ```text
+  POUR chaque valeur de 1 à 10
+      afficher la valeur
+  FIN POUR
+  ```
+- Puis seulement montrer l'équivalent Rust et expliquer les différences.
+- Les exemples naturels doivent clarifier le fonctionnement, pas être présentés comme de la syntaxe Rust exacte.
 
 ## Exercices
-- **Simple :** vérifier une seule notion.
-- **Moyen :** combiner plusieurs notions déjà vues.
-- **Difficile :** résoudre un problème plus ouvert, avec réflexion sur la conception.
-- Les consignes doivent être testables et préciser les entrées/sorties attendues.
-- Lorsque cela aide, présenter d'abord le problème en langage naturel : contexte, objectif et étapes de raisonnement, avant de demander une traduction en Rust.
-- Ne pas introduire une notion indispensable qui n'a pas encore été enseignée.
-- Les corrections sont conservées séparément dans corrections/ ou dans un fichier de solution clairement identifié.
-- Ne pas publier la correction avant que l'apprenant ait tenté l'exercice, sauf demande explicite.
+- Exactement trois exercices par cours : simple, moyen et difficile.
+- Simple : vérifier une notion principale.
+- Moyen : combiner plusieurs notions déjà enseignées.
+- Difficile : résoudre un problème plus ouvert, avec réflexion sur la conception.
+- Les consignes précisent le contexte, l'objectif, les entrées/sorties attendues et les critères de réussite.
+- Présenter d'abord le problème en langage naturel lorsque cela aide.
+- Ne jamais exiger une notion qui n'a pas encore été enseignée.
+- Ne pas fournir les solutions avant la tentative, sauf demande explicite.
+- L'apprenant peut faire les exercices en plusieurs séances ; la difficulté ne doit pas conduire à accélérer artificiellement.
+
+## Corrections et traçabilité
+- Distinguer strictement : correction de référence, tentative réelle de l'apprenant, retour pédagogique et statut de validation.
+- Ne jamais inventer une tentative, une réponse ou une validation.
+- Si l'énoncé est connu mais que la tentative n'a pas été retrouvée, conserver la correction comme « à compléter après tentative » ou « solution de référence non encore discutée ».
+- Les corrections expliquent le raisonnement, les erreurs rencontrées et les variantes acceptées.
+- Les corrections sont ajoutées après la tentative, puis le journal et la progression sont mis à jour.
+
+## Algorithmique et logique
+- Ne pas présumer que l'apprenant maîtrise l'algorithmique.
+- Apprendre à analyser un problème, identifier entrées/sorties et contraintes, décomposer la solution, rédiger un pseudo-code simple, puis traduire les étapes en Rust.
+- Revoir progressivement conditions, booléens, boucles, parcours, recherche, tri, structures de données et complexité au moment utile.
+- Relier l'algorithmique à des problèmes concrets ; découper les rappels trop longs en séances dédiées.
 
 ## Projets de fin de phase
 Chaque projet comprend un objectif concret, une mise en situation, un cahier des charges progressif, des critères d'acceptation, une arborescence adaptée au niveau, des tests de validation et un bilan des notions réutilisées.
 
-Un projet existant peut évoluer au fil des phases. Les changements doivent rester compréhensibles et être introduits au bon moment.
+## QCM et évaluations
+- Pas de QCM systématique à chaque cours.
+- Prévoir un QCM de 5 à 10 questions à la fin de chaque phase et éventuellement d'une grande partie cohérente.
+- Ne questionner que sur des notions déjà enseignées.
+- Demander les réponses avant le corrigé.
+- Le QCM complète les exercices et le projet ; il ne les remplace pas.
 
-## Algorithmique et logique de programmation
-- Évaluer au fil des cours si une notion d'algorithmique ou de logique est nécessaire pour comprendre ou résoudre les exercices.
-- Ne pas présumer que l'apprenant maîtrise l'algorithmique. Expliquer les notions nécessaires avant de demander de les appliquer en Rust.
-- Apprendre à analyser un problème, identifier entrées/sorties et contraintes, décomposer la solution, rédiger un pseudo-code simple, puis traduire les étapes en Rust.
-- Revoir progressivement conditions, booléens, boucles, parcours, recherche, tri, structures de données et complexité, au moment où ces sujets deviennent utiles.
-- Si un rappel important ne tient pas dans le cours prévu, le découper en une ou plusieurs séances dédiées. Adapter les exercices pour ne mobiliser que des notions déjà enseignées.
-- Relier systématiquement l'algorithmique à des problèmes concrets et au code Rust du parcours.
-
-## QCM et évaluations de connaissances
-- Ne pas ajouter de QCM à chaque cours quotidien. Au début du parcours, privilégier les explications, les exemples guidés et la pratique.
-- Prévoir un QCM court à la fin de chaque phase et, si cela apporte une vraie valeur, à la fin d'une grande partie cohérente (plusieurs cours autour d'un même ensemble de notions).
-- Un QCM comporte généralement 5 à 10 questions, avec une difficulté adaptée aux notions effectivement enseignées. Il peut mêler compréhension de concepts, lecture de code, prédiction du résultat et repérage d'erreurs.
-- Ne jamais interroger sur une notion qui n'a pas encore été enseignée.
-- Demander les réponses avant de donner le corrigé, sauf demande explicite. Après la tentative, expliquer chaque réponse, y compris les bonnes réponses lorsque cela aide à consolider la compréhension.
-- Utiliser les erreurs du QCM pour identifier les notions à revoir et proposer une reprise ou des exercices ciblés. Le QCM est un outil de diagnostic et ne remplace ni les exercices de programmation ni le projet.
-
-## Progression et validation
-- Une séance est « étudiée » lorsque le cours a été parcouru.
-- Elle est « exercée » lorsque les trois exercices ont été tentés.
-- Elle est « validée » après correction et démonstration des compétences attendues.
-- Une phase est validée après son évaluation et son projet final.
-- Les notions fragiles sont inscrites dans la progression et révisées.
+## Progression et statuts
+- **Préparé** : contenu rédigé, pas nécessairement étudié.
+- **Étudié** : cours parcouru.
+- **Exercé** : exercices tentés.
+- **Validé** : compétences démontrées après correction.
+- **À revoir** : notion comprise partiellement ou fragile.
+- Ne jamais déduire « validé » du simple fait que le cours existe.
 
 ## Environnements
 - Rust Playground en priorité pour les exemples autonomes compatibles.
-- Cargo local pour les projets multi-fichiers, les dépendances, les tests, les accès fichiers et le réseau.
-- Cible embarquée locale pour no_std, la compilation croisée et le RP2350.
-- Toujours préciser les limites du Playground et ne jamais prétendre qu'un exemple matériel ou réseau s'y exécute réellement.
+- Cargo local pour les projets multi-fichiers, dépendances, tests, fichiers et réseau.
+- Cible embarquée locale pour `no_std`, compilation croisée et RP2350.
+- Préciser les limites du Playground.
 
 ## Nommage
-- Cours : jour-001.md, jour-002.md, etc.
-- Corrections : jour-001-correction.md ou dossier corrections/.
-- Projets : dossiers avec un nom court en kebab-case.
-- Utiliser des chemins et des noms cohérents dans tout le dépôt.
+- Cours : `jour-001.md`.
+- Exercices : `jour-001-exercices.md`.
+- Corrections : `jour-001-correction.md`.
+- Projets : dossiers en kebab-case.
