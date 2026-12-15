@@ -72,3 +72,13 @@ Ce journal conserve les séances réellement suivies et les décisions pédagogi
 - Prochaine séance : Jour 007 — Chaînes de caractères (`String` et `&str`).
 
 Les prochaines entrées préciseront le numéro du cours, les exercices tentés, les points à revoir et les validations obtenues.
+
+
+## 15 décembre 2026 — Synchronisation documentaire du dépôt
+- Reconstitution et mise en cohérence des ressources de la Phase 1 à partir des séances réellement consignées dans ce journal.
+- Ajout des cours des Jours 003 à 007 et des fichiers d'énoncés séparés pour les Jours 001 à 007.
+- Ajout des corrections des Jours 003 à 006 à partir des résultats consignés ; les exemples de code sont identifiés comme solutions de référence lorsqu'ils ne reproduisent pas mot pour mot les tentatives originales.
+- Conservation des corrections existantes des Jours 001 et 002.
+- Jour 007 : cours et exercices préparés sur `String` et `&str`. La correction reste en attente des tentatives ; aucune validation n'est attribuée à ce jour sur la base des seules ressources rédigées.
+- Réorganisation des conventions : le cours, les énoncés et les corrections sont désormais trois fichiers distincts. Chaque cours se termine par une pause obligatoire demandant si l'apprenant a des questions avant de présenter les exercices.
+- Les exemples en langage naturel et le pseudo-code sont privilégiés lorsqu'ils facilitent la compréhension, notamment pour expliquer `for` et `while`.
