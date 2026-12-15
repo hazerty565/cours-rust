@@ -188,4 +188,18 @@ La séance est validée lorsque l'apprenant sait :
 - expliquer que `println!` est une macro d'affichage ;
 - utiliser `\n` pour insérer un retour à la ligne ;
 - produire et exécuter un petit programme qui affiche plusieurs lignes.
+## Pause avant les exercices
+
+Les trois énoncés sont conservés séparément dans `../exercices/jour-001-exercices.md`.
+
+**Pause obligatoire :** as-tu des questions sur les notions de ce cours ? Souhaites-tu une explication ou un exemple supplémentaire ? Les exercices ne seront proposés qu'après cette étape, lorsque tu seras prêt.
+
+## Critères de validation du cours
+
+La séance est validée lorsque l'apprenant sait :
+- décrire simplement le rôle du compilateur ;
+- identifier `main` comme point d'entrée d'un programme exécutable classique ;
+- expliquer que `println!` est une macro d'affichage ;
+- utiliser `\n` pour insérer un retour à la ligne ;
+- produire et exécuter un petit programme qui affiche plusieurs lignes.
 
