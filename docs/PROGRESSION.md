@@ -31,7 +31,8 @@ Dernière mise à jour : 16 décembre 2026
 | Jour 004 | Conditions (`if`, `else if`, `else`) | Validé |
 | Jour 005 | Boucles (`loop`, `while`, `for`, `break`, `continue`) | Validé |
 | Jour 006 | Tableaux (`array`) et collections (`Vec`) | Validé |
-| Jour 007 | Chaînes de caractères (`String` et `&str`) | Validé |\n| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |
+| Jour 007 | Chaînes de caractères (`String` et `&str`) | Validé |
+| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
@@ -82,7 +83,9 @@ Dernière mise à jour : 16 décembre 2026
 - Rechercher un élément avec une boucle `for`, une condition `if` et un retour anticipé `return`.
 - Comprendre le principe de `.iter().any(...)` pour tester si au moins un élément satisfait une condition.
 
-## Compétences acquises\n- Déclarer une fonction avec `fn` et définir des paramètres typés.
+
+
+- Déclarer une fonction avec `fn` et définir des paramètres typés.
 - Distinguer les paramètres déclarés dans une fonction des arguments transmis lors de son appel.
 - Déclarer un type de retour avec `->` et retourner un résultat de type `i32` ou `bool`.
 - Utiliser l'expression finale d'un bloc comme valeur de retour et expliquer l'effet du point-virgule.
@@ -92,7 +95,8 @@ Dernière mise à jour : 16 décembre 2026
 - Combiner des conditions booléennes avec `&&` pour appliquer plusieurs critères métier.
 - Parcourir un tableau de tuples avec `for`, décomposer chaque tuple dans les variables correspondantes et transmettre ces variables comme arguments à une fonction.
 - Utiliser le booléen retourné par une fonction dans un branchement `if / else`.
-\n## Compétences à revoir
+
+## Compétences à revoir
 - Consolider les priorités opératoires et la distinction entre expressions et instructions (notamment l'effet du point-virgule sur la valeur renvoyée par un bloc).
 - Continuer à pratiquer la construction de conditions composées et l'ordre des conditions métier, notamment dans des cas de supervision industrielle.
 - Renforcer la distinction entre afficher une valeur avec `println!` et produire une valeur avec une expression `if`.
