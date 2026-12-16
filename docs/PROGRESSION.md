@@ -1,14 +1,14 @@
 # Progression personnelle
 
-Dernière mise à jour : 15 décembre 2026
+Dernière mise à jour : 16 décembre 2026
 
 ## État général
 - **Objectif :** autonomie avancée en Rust au 30 novembre 2027.
 - **Rythme visé :** 20 à 30 minutes par séance.
 - **Phase actuelle :** Phase 1 — Fondations.
-- **Dernier cours validé :** Jour 007 — Chaînes de caractères (`String` et `&str`).
-- **Prochain cours :** Jour 008, selon le programme de la Phase 1.
-- **Statut global :** formation en cours ; sept cours validés.
+- **Dernier cours validé :** Jour 008 — Fonctions, paramètres et valeurs de retour.
+- **Prochain cours :** Jour 009, selon le programme de la Phase 1.
+- **Statut global :** formation en cours ; huit cours validés.
 
 ## Phases
 | Phase | Statut | Projet de fin de phase |
@@ -31,7 +31,7 @@ Dernière mise à jour : 15 décembre 2026
 | Jour 004 | Conditions (`if`, `else if`, `else`) | Validé |
 | Jour 005 | Boucles (`loop`, `while`, `for`, `break`, `continue`) | Validé |
 | Jour 006 | Tableaux (`array`) et collections (`Vec`) | Validé |
-| Jour 007 | Chaînes de caractères (`String` et `&str`) | Validé |
+| Jour 007 | Chaînes de caractères (`String` et `&str`) | Validé |\n| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
@@ -82,7 +82,17 @@ Dernière mise à jour : 15 décembre 2026
 - Rechercher un élément avec une boucle `for`, une condition `if` et un retour anticipé `return`.
 - Comprendre le principe de `.iter().any(...)` pour tester si au moins un élément satisfait une condition.
 
-## Compétences à revoir
+## Compétences acquises\n- Déclarer une fonction avec `fn` et définir des paramètres typés.
+- Distinguer les paramètres déclarés dans une fonction des arguments transmis lors de son appel.
+- Déclarer un type de retour avec `->` et retourner un résultat de type `i32` ou `bool`.
+- Utiliser l'expression finale d'un bloc comme valeur de retour et expliquer l'effet du point-virgule.
+- Utiliser `return` pour quitter explicitement une fonction en retournant une valeur.
+- Récupérer le résultat d'une fonction dans une variable et le réutiliser dans `main`.
+- Séparer la responsabilité d'une fonction de calcul ou de décision de celle qui affiche le résultat.
+- Combiner des conditions booléennes avec `&&` pour appliquer plusieurs critères métier.
+- Parcourir un tableau de tuples avec `for`, décomposer chaque tuple dans les variables correspondantes et transmettre ces variables comme arguments à une fonction.
+- Utiliser le booléen retourné par une fonction dans un branchement `if / else`.
+\n## Compétences à revoir
 - Consolider les priorités opératoires et la distinction entre expressions et instructions (notamment l'effet du point-virgule sur la valeur renvoyée par un bloc).
 - Continuer à pratiquer la construction de conditions composées et l'ordre des conditions métier, notamment dans des cas de supervision industrielle.
 - Renforcer la distinction entre afficher une valeur avec `println!` et produire une valeur avec une expression `if`.
@@ -96,6 +106,10 @@ Dernière mise à jour : 15 décembre 2026
 - Consolider la transformation d'un `&str` en `String` avant de l'ajouter à un `Vec<String>` avec `push()`.
 
 ## Observations pédagogiques
+
+Au Jour 008, les trois exercices sur les fonctions ont été validés. L'exercice 3 a demandé plusieurs itérations : la difficulté principale était de comprendre qu'un élément du tableau était un tuple de trois valeurs et qu'il fallait le décomposer avant d'appeler une fonction attendant trois arguments. L'apprenant a finalement utilisé `for (id, temperature, fonctionnelle) in pieces`, transmis les trois variables à `verifier_piece` et combiné le seuil de température avec l'état fonctionnel grâce à `&&`. Réactiver le passage d'arguments, la décomposition des tuples, la séparation calcul/affichage et l'expression finale sans point-virgule.
+
+## Observations pédagogiques
 Au Jour 002, une première affectation a révélé une incompatibilité entre `u8` et le littéral décimal `25.5`. La variable a été redéclarée en `f32`, puis l'exercice a été validé.
 
 Au Jour 005, l'utilisateur a correctement identifié la différence entre les intervalles `..` et `..=`. Dans l'exercice `while`, le message d'alerte après la boucle a d'abord été oublié, puis ajouté. Dans l'exercice de production, plusieurs essais ont été nécessaires pour placer les contrôles dans le bon ordre : vérifier la pièce défectueuse avant l'affichage du traitement, puis vérifier l'arrêt d'urgence avant le traitement de la pièce concernée.
@@ -105,6 +119,8 @@ Au Jour 006, les trois exercices ont été réussis. Les expérimentations compl
 Au Jour 007, les trois exercices ont été validés, mais l'exercice de gestionnaire de messages a demandé un guidage étape par étape. Les principales difficultés ont porté sur l'utilisation effective du résultat de `.contains()`, le placement de `return true` à l'intérieur d'une condition, la conversion du paramètre `&str` en `String` avant `.push()`, et la mutabilité du vecteur. L'utilisateur a corrigé ces points et produit le programme final fonctionnel. Le mini-QCM de consolidation a été réussi avec 3/3. Prévoir des rappels espacés plutôt que considérer toutes ces notions comme définitivement automatisées.
 
 ## Historique des validations
+- **16 décembre 2026 — Jour 008 validé :** trois exercices réussis sur les fonctions. Exercice 1 : fonction `salutation(nom: &str)` appelée trois fois avec trois prénoms. Exercice 2 : fonctions `additionner` et `multiplier` retournant un `i32`, résultats récupérés puis affichés séparément ; une fonction d'affichage auxiliaire a été utilisée. Exercice 3 : fonction `verifier_piece(id, temperature, fonctionnelle) -> bool`, tableau de quatre tuples parcouru avec `for`, décomposition des trois valeurs, transmission des arguments et affichage selon le booléen retourné. Résultats corrects : pièces 1 et 4 acceptées, pièces 2 et 3 rejetées. Difficulté notable : comprendre le passage d'un tuple à trois paramètres ; réussite obtenue après explication de la décomposition `for (id, temperature, fonctionnelle) in pieces`. La condition finale est `temperature <= 80.0 && fonctionnelle`. Points à réactiver : paramètres/arguments, tuple destructuring, séparation calcul/affichage, portée des variables, point-virgule sur l'expression finale. Le paramètre `id` de la fonction finale est inutilisé et peut déclencher un avertissement, sans invalider l'exercice.
+
 - **15 décembre 2026 — Jour 007 validé :** trois exercices réussis sur `String` / `&str`, emprunts et gestionnaire de messages. L'exercice 3 a nécessité plusieurs corrections guidées, mais l'utilisateur a finalement écrit une recherche correcte avec `for`, `if` et `return`, puis une fonction d'ajout générique avec `push(message.to_string())`. Il a correctement utilisé `let mut` pour modifier le vecteur et passé les arguments attendus. Mini-QCM : 3/3. Points à réactiver : emprunts, retours anticipés, conversion `&str` vers `String`, slices et itérateurs.
 - **15 décembre 2026 — Jour 006 validé :** cours sur les tableaux (`array`) et les vecteurs (`Vec`). Exercice 1 — températures : accès à la troisième valeur avec `temperatures[2]`, comptage avec `len()` et parcours avec `for` ; validé. Exercice 2 — tableau mutable : modification des premier et troisième éléments, puis parcours/affichage ; validé. Exercice 3 — cartes OpenVisor : création d'un `Vec`, ajout des slots 6 et 8 avec `push()`, comptage avec `len()` et parcours ; validé. Expérimentations complémentaires autonomes : ajout de plusieurs valeurs avec une boucle `for` et `push()`, suppression du dernier élément avec `pop()`, suppression du slot 7 avec `remove(4)`, puis insertion des valeurs 3 et 4 avec `insert()`. Questions traitées : insertion avec décalage, différence entre remplacement par index et insertion, différence entre `pop()` et `remove()`, et distinction entre indice du vecteur et numéro de slot physique. **Bilan : Jour 006 validé, trois exercices réussis.**
 - **15 décembre 2026 — Jour 005 validé :** trois exercices réalisés sur les boucles. Exercice 1 : parcours de 1 à 10 avec `for compteur in 1..=10`, validé après correction de la borne exclusive/inclusive. Exercice 2 : surveillance d'une température avec `while`, départ à 60 °C et incrément de 5 °C ; message d'alerte ajouté après la boucle. Exercice 3 : contrôle d'une ligne de production avec `loop`, `continue` et `break` ; l'utilisateur a compris leur différence et corrigé l'ordre des contrôles. **Bilan : Jour 005 validé.**
