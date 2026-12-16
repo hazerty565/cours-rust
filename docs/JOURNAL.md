@@ -90,3 +90,22 @@ Ce journal conserve les séances réellement suivies et les décisions pédagogi
 - Le Jour 007 est désormais documenté et validé après réalisation des trois exercices ; sa correction complète est disponible dans `phases/01-fondations/corrections/jour-007-correction.md`.
 - Réorganisation des conventions : le cours, les énoncés et les corrections sont trois fichiers distincts. Chaque cours se termine par une pause obligatoire demandant si l'apprenant a des questions avant de présenter les exercices.
 - Les exemples en langage naturel et le pseudo-code sont privilégiés lorsqu'ils facilitent la compréhension, notamment pour expliquer `for` et `while`.
+
+
+## 16 décembre 2026 — Jour 008 : Fonctions, paramètres et valeurs de retour
+- Étude des déclarations de fonctions avec `fn`, des paramètres typés, des arguments transmis à l'appel, des types de retour avec `->`, de l'expression finale sans point-virgule et de l'utilisation de `return`.
+- Travail sur la distinction entre calcul/prise de décision et affichage : une fonction peut retourner une valeur, tandis que `main` ou une fonction dédiée décide de l'afficher.
+- Environnement utilisé : Rust Playground.
+- **Exercice 1 — Saluer plusieurs personnes :** validé. L'apprenant a d'abord écrit une fonction correcte mais ne l'a appelée qu'une fois. Il a ensuite ajouté trois variables `&str` et trois appels avec des prénoms différents. **Exercice 1 validé.**
+- **Exercice 2 — Calculer puis afficher :** validé. Première version : les fonctions retournaient bien les résultats mais effectuaient aussi l'affichage et les résultats n'étaient pas récupérés dans `main`. Après clarification, l'apprenant a séparé `additionner`, `multiplier` et une fonction d'affichage, stocké les valeurs retournées et réutilisé les deux variables d'entrée. Résultats corrects : 40 et 375. La convention de nommage recommandée est `afficher` en `snake_case` plutôt que `Afficher`. **Exercice 2 validé.**
+- **Exercice 3 — Contrôle qualité industriel :** validé après plusieurs tentatives guidées. L'apprenant a choisi spontanément un tableau de tuples et une boucle `for` pour tester quatre pièces. La principale difficulté a été de transmettre les trois informations du tuple à une fonction attendant trois paramètres. Après explication de la décomposition, il a écrit `for (id, temperature, fonctionnelle) in pieces`, puis l'appel `verifier_piece(id, temperature, fonctionnelle)`. Il a corrigé une comparaison initialement inversée et ajouté le contrôle `fonctionnelle` avec `&&`. La fonction finale retourne `temperature <= 80.0 && fonctionnelle`. Les quatre états affichés sont corrects : pièce 1 acceptée, pièce 2 rejetée, pièce 3 rejetée, pièce 4 acceptée.
+- **Compétences démontrées :** déclarer et appeler des fonctions ; transmettre plusieurs arguments typés ; retourner un `i32` et un `bool` ; récupérer une valeur retournée ; distinguer affichage et calcul ; utiliser `&&` ; parcourir un tableau de tuples, décomposer les tuples et transmettre les valeurs à une fonction ; exploiter un booléen dans `if / else`.
+- **Points à réactiver :** paramètres et arguments, décomposition de tuples dans une boucle, portée des variables, expression finale et point-virgule, séparation des responsabilités et conventions de nommage Rust. Le paramètre `id` est conservé dans la signature demandée mais n'est pas utilisé dans le corps de `verifier_piece`, ce qui peut générer un avertissement.
+- **Bilan : Jour 008 validé — trois exercices réussis.** La difficulté de transmission des données a été résolue par l'apprenant avec un guidage progressif ; prévoir des rappels espacés.
+- Prochaine séance : Jour 009, conformément au programme de la Phase 1.
+
+## Synchronisation documentaire du dépôt — 16 décembre 2026
+- Ajout des trois fichiers distincts du Jour 008 : cours, énoncés et correction.
+- Mise à jour de l'index de la Phase 1 et du README principal pour inclure le Jour 008.
+- Mise à jour de `docs/PROGRESSION.md` : huit cours validés, Jour 008 comme dernier cours validé et Jour 009 comme prochaine séance.
+- Ajout des compétences démontrées et des difficultés pédagogiques observées, sans considérer les notions à réactiver comme définitivement automatisées.
