@@ -10,7 +10,8 @@ La phase contient les premières séances du parcours.
 | 004 | Conditions | [Cours](cours/jour-004.md) | [Énoncés](exercices/jour-004-exercices.md) | [Correction](corrections/jour-004-correction.md) |
 | 005 | Boucles | [Cours](cours/jour-005.md) | [Énoncés](exercices/jour-005-exercices.md) | [Correction](corrections/jour-005-correction.md) |
 | 006 | Tableaux et vecteurs | [Cours](cours/jour-006.md) | [Énoncés](exercices/jour-006-exercices.md) | [Correction](corrections/jour-006-correction.md) |
-| 007 | Chaînes de caractères | [Cours](cours/jour-007.md) | [Énoncés](exercices/jour-007-exercices.md) | [Correction](corrections/jour-007-correction.md) |\n| 008 | Fonctions, paramètres et valeurs de retour | [Cours](cours/jour-008.md) | [Énoncés](exercices/jour-008-exercices.md) | [Correction](corrections/jour-008-correction.md) |
+| 007 | Chaînes de caractères | [Cours](cours/jour-007.md) | [Énoncés](exercices/jour-007-exercices.md) | [Correction](corrections/jour-007-correction.md) |
+| 008 | Fonctions, paramètres et valeurs de retour | [Cours](cours/jour-008.md) | [Énoncés](exercices/jour-008-exercices.md) | [Correction](corrections/jour-008-correction.md) |
 
 **Progression :** les Jours 001 à 008 sont validés et consignés dans le journal. Le Jour 008 a été validé le 16 décembre 2026 après la réalisation des trois exercices. Le Jour 009 est la prochaine séance.
 
