@@ -92,7 +92,7 @@ fn main() {
         }
     }
 
-    println!("\\n-------------------------");
+    println!("\n-------------------------");
     println!("Machines conformes : {}", conformes);
     println!("Machines en défaut : {}", defauts);
 }
