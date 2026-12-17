@@ -19,13 +19,15 @@ Chaque journée de formation est répartie en trois fichiers distincts : cours, 
 Les exercices ne sont proposés qu'après une pause explicite pour les questions à la fin du cours.
 - [Programme des phases](docs/PROGRAMME.md)
 - [Progression personnelle](docs/PROGRESSION.md)
-- [Conventions pédagogiques](docs/CONVENTIONS.md)
+- [Conventions pédagogiques et procédure de synchronisation GitHub](docs/CONVENTIONS.md)
 - [Journal des séances](docs/JOURNAL.md)
 - [Phases et cours](phases/)
 - [Projets fil rouge](projets/)
 
 ## Méthode de travail
 Les cours sont rédigés en français. Les exercices sont proposés sans solution immédiate. Les corrections sont ajoutées après tentative et discussion. Une phase est validée par les compétences acquises et son projet final, pas uniquement par le nombre de cours lus.
+
+Le dépôt est la source de vérité pour les cours, exercices, corrections et la progression. Quand l'apprenant demande « synchronise sur GitHub », tous les fichiers concernés par la séance sont mis à jour et vérifiés : cours, exercices, correction (si les tentatives ont eu lieu), progression, journal et documents de référence si nécessaire. La synchronisation est déclenchée explicitement, elle n'est pas automatique en arrière-plan.
 
 ## Environnements
 1. **Rust Playground** pour les premières notions et les exemples compatibles.
@@ -35,4 +37,4 @@ Les cours sont rédigés en français. Les exercices sont proposés sans solutio
 Le Playground ne remplace pas un environnement local : les applications desktop Tauri, les serveurs réseau complets et les programmes exécutés sur un microcontrôleur nécessitent un environnement adapté.
 
 ## Suivi
-Le dépôt est la source de vérité pour les cours et la progression validée. Les conversations ChatGPT servent aux séances, aux questions et aux corrections. Après chaque séance ou validation importante, le journal et la progression sont mis à jour.
+Après chaque séance ou validation importante, le journal et la progression sont mis à jour. Les statuts reflètent uniquement le travail réellement réalisé et les compétences démontrées.
