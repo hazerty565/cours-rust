@@ -5,9 +5,10 @@ Formation progressive en Rust, du niveau débutant à l'autonomie sur des projet
 ## Objectifs
 - Étudier régulièrement, environ **20 à 30 minutes par séance**.
 - Lire un cours détaillé de **10 à 15 minutes**.
-- Réaliser trois exercices par séance : simple, moyen et difficile.
+- Réaliser trois exercices par séance : simple, moyen et difficile, avec un 4e ou un 5e exercice lorsque la valeur pédagogique le justifie.
 - Construire un projet concret à la fin de chaque phase.
 - Comprendre le langage et son écosystème, pas seulement recopier des exemples.
+- Développer progressivement le raisonnement, la conception et la capacité à justifier des décisions techniques.
 
 ## Organisation
 
@@ -18,8 +19,9 @@ Chaque journée de formation est répartie en trois fichiers distincts : cours, 
 
 Les exercices ne sont proposés qu'après une pause explicite pour les questions à la fin du cours.
 - [Programme des phases](docs/PROGRAMME.md)
-- [Progression personnelle](docs/PROGRESSION.md)
+- [Méthode pédagogique détaillée](docs/METHODE_PEDAGOGIQUE.md)
 - [Conventions pédagogiques et procédure de synchronisation GitHub](docs/CONVENTIONS.md)
+- [Progression personnelle](docs/PROGRESSION.md)
 - [Journal des séances](docs/JOURNAL.md)
 - [Phases et cours](phases/)
 - [Projets fil rouge](projets/)
