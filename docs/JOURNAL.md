@@ -109,3 +109,22 @@ Ce journal conserve les séances réellement suivies et les décisions pédagogi
 - Mise à jour de l'index de la Phase 1 et du README principal pour inclure le Jour 008.
 - Mise à jour de `docs/PROGRESSION.md` : huit cours validés, Jour 008 comme dernier cours validé et Jour 009 comme prochaine séance.
 - Ajout des compétences démontrées et des difficultés pédagogiques observées, sans considérer les notions à réactiver comme définitivement automatisées.
+
+
+## 17 décembre 2026 — Jour 009 : Tuples, tableaux et vecteurs de tuples
+- Étude des tuples, de leur accès par position, de la décomposition (*destructuring*), des tableaux et Vec contenant des tuples, du parcours avec for, des conditions composées, des fonctions booléennes et des compteurs.
+- Environnement utilisé : Rust Playground.
+- **Exercice 1 — Une machine :** validé. L'apprenant a d'abord proposé un tableau contenant un tuple et une boucle, solution fonctionnelle mais plus complexe que nécessaire pour une seule machine. Il a ensuite écrit un tuple unique, l'a décomposé en id, temperature et fonctionnelle, puis a affiché les trois valeurs.
+- **Exercice 2 — Parc de cinq machines :** validé. L'apprenant a d'abord essayé de décomposer le tableau comme un tuple unique. Après accompagnement, il a placé la décomposition dans la boucle for. La condition d'alerte utilise temperature > 80.0 || !fonctionnelle. Une erreur de comparaison entre flottant et entier a été corrigée avec le suffixe décimal .0. L'apprenant a remarqué que 80. est également une notation flottante valide.
+- **Exercice 3 — Supervision d'un parc dynamique :** validé. Création d'un Vec mutable de trois tuples, ajout de la quatrième machine avec push(), fonction est_conforme(temperature: f64, fonctionnelle: bool) -> bool, deux compteurs mutables, parcours et décomposition dans la boucle, affichage de OK/DEFAUT et bilan après la boucle. Résultat confirmé : deux machines conformes et deux en défaut.
+- **Amélioration idiomatique :** après validation, la fonction est_conforme a été simplifiée en retournant directement temperature <= 80.0 && fonctionnelle. Le code initial avec if/else était correct ; la simplification évite seulement une structure conditionnelle redondante.
+- **Compétences démontrées :** tuple, décomposition, tableau et Vec de tuples, push(), for, conditions || et !, fonction booléenne, compteurs et affichage d'un bilan après une boucle.
+- **Points à réactiver :** distinguer tuple et collection ; décomposer chaque élément dans la boucle ; comparer des flottants avec des flottants ; se rappeler où placer les compteurs et le bilan.
+- **Aperçu seulement :** struct a été présentée pour montrer l'intérêt de champs nommés, mais n'a pas été enseignée ni évaluée.
+- **Bilan : Jour 009 validé — trois exercices réussis.** Prochaine séance : Jour 010, conformément au programme de la Phase 1.
+
+## Synchronisation documentaire du dépôt — 17 décembre 2026
+- Création des trois artefacts du Jour 009 : cours, énoncés et correction.
+- Mise à jour de l'index de la Phase 1 et du README principal.
+- Mise à jour de la progression : neuf cours validés, Jour 009 comme dernier cours validé et Jour 010 comme prochaine séance.
+- La Phase 1 reste en cours. Aucun projet de phase, QCM de phase ou jalon ultérieur n'a été marqué comme validé.
