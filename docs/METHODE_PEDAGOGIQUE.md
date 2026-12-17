@@ -197,3 +197,55 @@ Les domaines privilégiés sont l'industrie, l'électronique, l'automatisation, 
 La réussite ne se mesure pas au nombre de lignes écrites, à la vitesse d'avancement ou à la capacité de reproduire un exemple. Elle se mesure à la capacité de comprendre le besoin, de raisonner, de concevoir une solution, de justifier les choix, de vérifier le résultat et de retrouver les informations manquantes.
 
 **Former un développeur autonome qui comprend ce qu'il construit, et non un apprenant qui récite ou recopie du code.**
+
+
+## 16. Distinguer lecture, compréhension, conception et production
+
+Le suivi pédagogique distingue explicitement quatre compétences qui ne progressent pas nécessairement au même rythme :
+
+1. **Lire du code** : reconnaître les constructions et suivre ce que le programme exécute.
+2. **Comprendre du code** : expliquer le rôle des instructions, des données et le comportement obtenu.
+3. **Concevoir une solution** : partir d'un besoin encore non résolu, déterminer une stratégie, choisir les opérations et les données, organiser les étapes et anticiper les cas limites.
+4. **Produire du code** : traduire une stratégie en Rust, compiler, tester et corriger le programme.
+
+Savoir lire et comprendre un exemple ne prouve pas encore que l'apprenant sait concevoir ou produire seul. Inversement, une difficulté de syntaxe Rust ne doit pas masquer un raisonnement algorithmique pertinent. Évaluer et commenter ces dimensions séparément.
+
+La conception algorithmique et la production de code sont des compétences à construire par la pratique. Ne pas attendre qu'elles apparaissent spontanément après les explications théoriques : leur consacrer des activités explicites et répétées.
+
+## 17. Entraînement explicite à la conception algorithmique
+
+Avant de demander une implémentation Rust, proposer régulièrement de petits problèmes sans code à écrire. Demander à l'apprenant de formuler sa démarche en français, avec un schéma ou en pseudo-code. L'objectif initial est de rendre visible sa manière de raisonner, pas de trouver immédiatement la solution parfaite.
+
+Pour chaque problème, guider progressivement les questions suivantes :
+- Quel résultat cherche-t-on exactement ?
+- Quelles sont les données d'entrée et les informations disponibles ?
+- Quel résultat doit-on produire ?
+- Quelles règles, contraintes et situations anormales faut-il prendre en compte ?
+- Quelles étapes simples permettraient d'obtenir le résultat ?
+- Faut-il une condition, une répétition, un parcours, une recherche, un état à mémoriser ou une structure de données ? Pourquoi ?
+- Comment vérifier que la démarche fonctionne sur un cas normal, un cas limite et un cas d'erreur ?
+
+Faire pratiquer un cycle progressif :
+1. reformuler le besoin ;
+2. proposer une première stratégie, même incomplète ;
+3. simuler cette stratégie sur un exemple concret ;
+4. repérer les oublis et les cas limites ;
+5. améliorer ou comparer la stratégie ;
+6. écrire le pseudo-code ;
+7. seulement ensuite, traduire en Rust.
+
+Ne pas imposer systématiquement une méthode de résolution unique. Quand plusieurs approches sont valables, les comparer selon la simplicité, la lisibilité, la robustesse et, lorsque c'est pertinent, le coût en temps ou en mémoire. Introduire les notions de complexité au moment où elles deviennent utiles.
+
+Prévoir également des exercices où l'apprenant doit choisir entre plusieurs outils déjà étudiés et expliquer pourquoi : condition ou boucle, tableau ou structure, fonction ou méthode, etc. Le but est d'apprendre à reconnaître le type de problème avant de choisir la construction Rust.
+
+Au début, réduire l'aide progressivement : exemple travaillé, problème guidé par questions, problème avec quelques indices, puis problème ouvert. Accepter une démarche exprimée en langage naturel ; ne pas pénaliser l'absence de syntaxe dans cette étape.
+
+## 18. Suivre séparément les quatre compétences
+
+Dans les bilans de séance et la progression, noter séparément les éléments réellement observés :
+- lecture du code ;
+- compréhension et explication ;
+- conception / raisonnement algorithmique ;
+- production / implémentation Rust.
+
+Pour chacune, utiliser les niveaux de compétence déjà définis (découverte, compréhension, autonomie, maîtrise avancée), sans déduire le niveau d'une compétence à partir d'une autre. En particulier, ne pas qualifier la conception d'autonome tant que l'apprenant n'a pas construit plusieurs stratégies pertinentes à partir d'énoncés nouveaux, avec une aide devenue limitée.
