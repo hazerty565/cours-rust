@@ -152,3 +152,14 @@ Chaque projet comprend un objectif concret, une mise en situation, un cahier des
 - Exercices : `jour-001-exercices.md`.
 - Corrections : `jour-001-correction.md`.
 - Projets : dossiers en kebab-case.
+
+
+## Lecture, compréhension, conception et production
+- Distinguer explicitement les capacités à lire du code, à l'expliquer, à concevoir une solution et à produire une implémentation Rust.
+- Ne pas considérer la lecture ou la compréhension d'un exemple comme une preuve de capacité à concevoir ou à coder sans modèle.
+- Évaluer séparément la logique algorithmique et la maîtrise de la syntaxe : un pseudo-code pertinent reste une réussite de raisonnement même s'il n'est pas du Rust valide.
+- Faire travailler régulièrement la conception avant l'implémentation : besoin, entrées/sorties, contraintes, étapes, choix d'approche, cas limites et vérification.
+- Prévoir des problèmes à résoudre d'abord en français, en schéma ou en pseudo-code, sans demander de Rust immédiatement.
+- Faire expliquer pourquoi une condition, une boucle, un parcours, une recherche ou une structure de données est adaptée au problème ; ne pas seulement demander de les utiliser.
+- Progression de l'autonomie : stratégie montrée, stratégie guidée, indices limités, puis problème nouveau à concevoir seul.
+- Dans les bilans, suivre distinctement lecture, compréhension, conception algorithmique et production de code. Ne pas déduire automatiquement le niveau de l'une à partir d'une autre.
