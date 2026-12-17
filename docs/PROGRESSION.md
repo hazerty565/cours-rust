@@ -32,7 +32,9 @@ Dernière mise à jour : 17 décembre 2026
 | Jour 005 | Boucles (`loop`, `while`, `for`, `break`, `continue`) | Validé |
 | Jour 006 | Tableaux (`array`) et collections (`Vec`) | Validé |
 | Jour 007 | Chaînes de caractères (`String` et `&str`) | Validé |
-| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |\n| Jour 009 | Tuples, tableaux et vecteurs de tuples | Validé |\n| Jour 010 | Structures (`struct`), emprunts et ownership | Validé |
+| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |
+| Jour 009 | Tuples, tableaux et vecteurs de tuples | Validé |
+| Jour 010 | Structures (`struct`), emprunts et ownership | Validé |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
@@ -152,4 +154,4 @@ Au Jour 009, les trois exercices ont été validés. Exercice 1 : création d'un
 
 
 ## Observations pédagogiques — Jour 010
-Les trois exercices sur les structures ont été validés. L'apprenant a produit seul une fonction d'affichage utilisant `&Capteur`, puis une fonction de mise à jour avec `&mut CarteElectronique`. La principale difficulté de l'exercice 2 était l'appel avec `&carte` au lieu de `&mut carte), ce qui a permis de clarifier les trois rôles de `mut`. Dans l'exercice 3, il a d'abord testé le diagnostic par valeur, puis commenté les réutilisations après transfert et observé que le diagnostic continuait de fonctionner. Il a correctement répondu que la signature `&CarteElectronique` convient si la fonction doit lire sans prendre la propriété. À réactiver : choix du mode de passage et diagnostics de valeur déplacée.
+Les trois exercices sur les structures ont été validés. L'apprenant a produit seul une fonction d'affichage utilisant `&Capteur`, puis une fonction de mise à jour avec `&mut CarteElectronique`. La principale difficulté de l'exercice 2 était l'appel avec `&carte` au lieu de `&mut carte`, ce qui a permis de clarifier les trois rôles de `mut`. Dans l'exercice 3, il a d'abord testé le diagnostic par valeur, puis commenté les réutilisations après transfert et observé que le diagnostic continuait de fonctionner. Il a correctement répondu que la signature `&CarteElectronique` convient si la fonction doit lire sans prendre la propriété. À réactiver : choix du mode de passage et diagnostics de valeur déplacée.
