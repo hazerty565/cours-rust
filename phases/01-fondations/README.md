@@ -11,8 +11,8 @@ La phase contient les premières séances du parcours.
 | 005 | Boucles | [Cours](cours/jour-005.md) | [Énoncés](exercices/jour-005-exercices.md) | [Correction](corrections/jour-005-correction.md) |
 | 006 | Tableaux et vecteurs | [Cours](cours/jour-006.md) | [Énoncés](exercices/jour-006-exercices.md) | [Correction](corrections/jour-006-correction.md) |
 | 007 | Chaînes de caractères | [Cours](cours/jour-007.md) | [Énoncés](exercices/jour-007-exercices.md) | [Correction](corrections/jour-007-correction.md) |
-| 008 | Fonctions, paramètres et valeurs de retour | [Cours](cours/jour-008.md) | [Énoncés](exercices/jour-008-exercices.md) | [Correction](corrections/jour-008-correction.md) |\n| 009 | Tuples, tableaux et vecteurs de tuples | [Cours](cours/jour-009.md) | [Énoncés](exercices/jour-009-exercices.md) | [Correction](corrections/jour-009-correction.md) |
+| 008 | Fonctions, paramètres et valeurs de retour | [Cours](cours/jour-008.md) | [Énoncés](exercices/jour-008-exercices.md) | [Correction](corrections/jour-008-correction.md) |\n| 009 | Tuples, tableaux et vecteurs de tuples | [Cours](cours/jour-009.md) | [Énoncés](exercices/jour-009-exercices.md) | [Correction](corrections/jour-009-correction.md) |\n| 010 | Structures (`struct`), emprunts et ownership | [Cours](cours/jour-010.md) | [Énoncés](exercices/jour-010-exercices.md) | [Correction](corrections/jour-010-correction.md) |
 
-**Progression :** les Jours 001 à 009 sont validés et consignés dans le journal. Le Jour 009 a été validé le 17 décembre 2026 après la réalisation des trois exercices. Le Jour 010 est la prochaine séance.
+**Progression :** les Jours 001 à 010 sont validés et consignés dans le journal. Le Jour 010 a été validé le 17 décembre 2026 après la réalisation des trois exercices. Le Jour 011 est la prochaine séance.
 
 Voir aussi le [programme général](../../docs/PROGRAMME.md), la [progression](../../docs/PROGRESSION.md) et les [conventions pédagogiques](../../docs/CONVENTIONS.md).
