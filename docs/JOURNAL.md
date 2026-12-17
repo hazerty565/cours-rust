@@ -128,3 +128,20 @@ Ce journal conserve les séances réellement suivies et les décisions pédagogi
 - Mise à jour de l'index de la Phase 1 et du README principal.
 - Mise à jour de la progression : neuf cours validés, Jour 009 comme dernier cours validé et Jour 010 comme prochaine séance.
 - La Phase 1 reste en cours. Aucun projet de phase, QCM de phase ou jalon ultérieur n'a été marqué comme validé.
+
+
+## 17 décembre 2026 — Jour 010 : Structures (`struct`), emprunts et ownership
+- Étude des structures comme types personnalisés composés de champs nommés et typés ; création d'instances, accès aux champs avec la notation pointée et affichage avec `#[derive(Debug)]` / `{:#?}`.
+- Travail sur les trois modes de transmission à une fonction : par référence immuable (`&T`), par référence mutable (`&mut T`) et par valeur (`T`).
+- **Exercice 1 — Afficher un capteur :** validé. Création de `Capteur` avec identifiant, température et état actif. Fonction d'affichage recevant `&Capteur`, affichage des champs et de la structure avec Debug. Le code final est correct.
+- **Exercice 2 — Mettre à jour une carte :** validé. Création de `CarteElectronique` avec numéro de slot, température et état de connexion. Fonction de lecture avec `&CarteElectronique` et fonction de mise à jour avec `&mut CarteElectronique`. L'appel a été corrigé de `&carte` vers `&mut carte`. L'utilisateur a correctement distingué la mutabilité de la liaison (`let mut carte`), le type de paramètre (`&mut CarteElectronique`) et la création de l'emprunt à l'appel (`&mut carte`).
+- **Exercice 3 — Diagnostiquer deux cartes :** validé. Deux instances distinctes ont été créées et affichées par emprunt. La fonction de diagnostic a été déclarée avec un paramètre par valeur (`CarteElectronique`) et appelée sans `&`, ce qui transfère la propriété. L'utilisateur a constaté que les diagnostics fonctionnaient après avoir commenté les réutilisations des variables déplacées. Il a ensuite correctement identifié `&CarteElectronique` comme signature à employer si le diagnostic doit seulement lire la carte sans en prendre la propriété. La variante empruntée a été identifiée conceptuellement ; le programme final testé était la version par valeur.
+- **Compétences démontrées :** définir et instancier une structure ; lire ses champs ; utiliser `Debug` ; écrire des fonctions qui empruntent ou modifient une structure ; comprendre le rôle de `mut` ; reconnaître un transfert de propriété et l'impossibilité de réutiliser une valeur déplacée.
+- **Points à réactiver :** distinguer précisément les trois formes de passage ; lire les diagnostics du compilateur liés à une valeur déplacée (E0382) ; ne pas confondre le paramètre de fonction et la mutabilité de la variable appelante. Les notions d'ownership et d'emprunt devront être approfondies avec les structures contenant des données non-Copy, notamment `String` et les collections.
+- **Bilan : Jour 010 validé — trois exercices réussis.** Prochaine séance : Jour 011, conformément au programme de la Phase 1.
+
+## Synchronisation documentaire du dépôt — 17 décembre 2026
+- Ajout des trois fichiers du Jour 010 : cours, énoncés des exercices et correction.
+- Mise à jour de l'index de la Phase 1 et du README principal.
+- Mise à jour de la progression : dix cours validés ; Jour 010 comme dernier cours validé et Jour 011 comme prochaine séance.
+- La Phase 1 reste en cours. Aucun projet de phase ni QCM de phase n'a été marqué comme validé.
