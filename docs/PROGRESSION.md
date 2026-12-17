@@ -38,7 +38,7 @@ Dernière mise à jour : 17 décembre 2026
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
 - Expliquer le rôle général du compilateur.
 - Utiliser la macro `println!` pour afficher du texte.
-- Insérer des retours à la ligne avec `\\n`.
+- Insérer des retours à la ligne avec `\n`.
 - Reconnaître le rôle du point-virgule dans une instruction simple.
 - Déclarer des variables avec `let` et distinguer l'immuabilité par défaut de la mutabilité avec `mut`.
 - Utiliser des annotations de type pour les entiers (`u8`, `i32`), les flottants (`f32`), les booléens (`bool`) et reconnaître l'inférence de type.
