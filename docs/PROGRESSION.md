@@ -1,14 +1,14 @@
 # Progression personnelle
 
-Dernière mise à jour : 16 décembre 2026
+Dernière mise à jour : 17 décembre 2026
 
 ## État général
 - **Objectif :** autonomie avancée en Rust au 30 novembre 2027.
 - **Rythme visé :** 20 à 30 minutes par séance.
 - **Phase actuelle :** Phase 1 — Fondations.
-- **Dernier cours validé :** Jour 008 — Fonctions, paramètres et valeurs de retour.
-- **Prochain cours :** Jour 009, selon le programme de la Phase 1.
-- **Statut global :** formation en cours ; huit cours validés.
+- **Dernier cours validé :** Jour 009 — Tuples, tableaux et vecteurs de tuples.
+- **Prochain cours :** Jour 010, selon le programme de la Phase 1.
+- **Statut global :** formation en cours ; neuf cours validés.
 
 ## Phases
 | Phase | Statut | Projet de fin de phase |
@@ -32,7 +32,7 @@ Dernière mise à jour : 16 décembre 2026
 | Jour 005 | Boucles (`loop`, `while`, `for`, `break`, `continue`) | Validé |
 | Jour 006 | Tableaux (`array`) et collections (`Vec`) | Validé |
 | Jour 007 | Chaînes de caractères (`String` et `&str`) | Validé |
-| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |
+| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |\n| Jour 009 | Tuples, tableaux et vecteurs de tuples | Validé |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
@@ -96,7 +96,15 @@ Dernière mise à jour : 16 décembre 2026
 - Parcourir un tableau de tuples avec `for`, décomposer chaque tuple dans les variables correspondantes et transmettre ces variables comme arguments à une fonction.
 - Utiliser le booléen retourné par une fonction dans un branchement `if / else`.
 
-## Compétences à revoir
+- Créer un tuple contenant des valeurs de types différents et accéder à ses éléments par position.
+- Décomposer un tuple (*destructuring*) dans des variables nommées.
+- Distinguer un tuple unique d'une collection de tuples.
+- Parcourir un tableau de tuples avec une boucle for et décomposer chaque tuple directement dans la boucle.
+- Créer un Vec mutable contenant des tuples et ajouter un élément avec push().
+- Combiner une fonction retournant un booléen avec une condition if / else.
+- Utiliser || et ! pour exprimer une règle de contrôle qualité.
+- Incrémenter des compteurs dans une boucle et afficher le bilan après le parcours.
+\n## Compétences à revoir
 - Consolider les priorités opératoires et la distinction entre expressions et instructions (notamment l'effet du point-virgule sur la valeur renvoyée par un bloc).
 - Continuer à pratiquer la construction de conditions composées et l'ordre des conditions métier, notamment dans des cas de supervision industrielle.
 - Renforcer la distinction entre afficher une valeur avec `println!` et produire une valeur avec une expression `if`.
@@ -135,3 +143,10 @@ Au Jour 007, les trois exercices ont été validés, mais l'exercice de gestionn
 
 ## Règle de mise à jour
 Mettre ce fichier à jour après une validation réelle. Ne pas marquer une notion, un exercice ou un projet comme acquis sur la seule base de sa lecture.
+
+
+## Observations pédagogiques — Jour 009
+Au Jour 009, les trois exercices ont été validés. Exercice 1 : création d'un tuple unique puis décomposition en trois variables. L'apprenant avait d'abord proposé une collection et une boucle, solution valide mais inutilement complexe pour un seul élément ; il a ensuite choisi la forme directe. Exercice 2 : parcours d'un tableau de cinq tuples, avec alerte si température supérieure à 80 °C ou machine non fonctionnelle. Une première décomposition portait sur le tableau au lieu de chaque tuple ; elle a été déplacée dans la boucle. Une erreur de comparaison entre flottant et entier a été corrigée en utilisant 80.0. Exercice 3 : création d'un Vec mutable, ajout avec push(), fonction est_conforme, parcours avec décomposition, compteurs conformes/défauts et bilan après la boucle. Le code final est correct. La version courte de la fonction, qui retourne directement temperature <= 80.0 && fonctionnelle, a été présentée comme amélioration idiomatique après validation.
+
+## Historique des validations
+- **17 décembre 2026 — Jour 009 validé :** trois exercices réussis sur les tuples, les tableaux de tuples et les vecteurs de tuples. Exercice 1 : tuple (42, 68.5, true), décomposé en id, temperature et fonctionnelle. Exercice 2 : tableau de cinq machines parcouru avec for ; alertes pour les machines 2, 3 et 4, OK pour les machines 1 et 5. Exercice 3 : Vec mutable de quatre machines, ajout de la quatrième avec push(), fonction est_conforme(temperature, fonctionnelle), décomposition dans la boucle, affichage des états, incrémentation de deux compteurs et bilan final (2 conformes, 2 en défaut). Difficultés observées : emplacement de la décomposition, comparaison flottant/entier, rappel des sorties attendues, position des compteurs et du bilan. Les trois exercices sont validés. Struct a été évoquée en aperçu seulement et n'est pas considérée comme acquise.
