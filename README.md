@@ -8,7 +8,8 @@ Formation progressive en Rust, du niveau débutant à l'autonomie sur des projet
 - Réaliser trois exercices par séance : simple, moyen et difficile, avec un 4e ou un 5e exercice lorsque la valeur pédagogique le justifie.
 - Construire un projet concret à la fin de chaque phase.
 - Comprendre le langage et son écosystème, pas seulement recopier des exemples.
-- Développer progressivement le raisonnement, la conception et la capacité à justifier des décisions techniques.
+- Développer progressivement le raisonnement, la conception algorithmique et la capacité à justifier des décisions techniques.
+- Suivre séparément la lecture, la compréhension, la conception d'une solution et la production de code : comprendre un programme ne signifie pas encore savoir en concevoir un.
 
 ## Organisation
 
