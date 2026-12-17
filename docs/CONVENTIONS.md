@@ -14,6 +14,29 @@ Chaque séance est séparée en trois artefacts :
 
 Le cours ne contient pas les énoncés complets ni les solutions. Il contient un lien vers le fichier d'exercices, mais ce lien ne doit être communiqué/ouvert qu'après la pause questions décrite ci-dessous. Le fichier de correction est indépendant et n'est enrichi qu'après les tentatives de l'apprenant.
 
+## Synchronisation GitHub
+
+Lorsque l'apprenant demande « synchronise sur GitHub » ou une formulation équivalente, synchroniser tous les éléments concernés par la séance en cours, et pas uniquement le fichier du cours.
+
+La synchronisation suit cette procédure :
+1. Mettre à jour le cours du jour.
+2. Mettre à jour le fichier des trois exercices (simple, moyen, difficile), en respectant la pause obligatoire avant leur présentation.
+3. Mettre à jour la correction après les tentatives et leur discussion. Ne jamais inventer une tentative ni une validation ; si les exercices n'ont pas encore été tentés, laisser la correction en attente.
+4. Mettre à jour `docs/PROGRESSION.md` avec le statut réellement démontré.
+5. Ajouter une entrée dans `docs/JOURNAL.md` résumant la séance, les notions abordées, les difficultés, les réussites et les décisions pédagogiques utiles.
+6. Mettre à jour les documents d'index ou de référence concernés (`README.md`, `docs/PROGRAMME.md`, ce fichier, index de phase ou de projet) uniquement si la structure ou les règles ont changé.
+
+Règles de synchronisation :
+- Conserver l'historique des cours, exercices et corrections ; ne pas écraser les séances précédentes.
+- Respecter la séparation entre cours, énoncés et corrections.
+- Ne pas marquer « étudié », « exercé » ou « validé » sans éléments concrets permettant de justifier le statut.
+- Ne modifier que les fichiers concernés ; éviter les changements sans rapport avec la séance.
+- Utiliser la branche principale du dépôt, sauf instruction contraire.
+- Après les écritures, relire ou récupérer les fichiers modifiés afin de vérifier que les changements sont bien présents sur GitHub.
+- Annoncer précisément les fichiers synchronisés et signaler toute opération non effectuée ou non vérifiée. Ne jamais prétendre qu'une synchronisation est terminée si elle ne l'est pas.
+
+Le dépôt GitHub est la source de vérité durable pour les cours, exercices, corrections et la progression. La synchronisation est déclenchée par une demande explicite de l'apprenant ; elle n'est pas automatique en arrière-plan.
+
 ## Structure d'un cours
 1. Titre, numéro, phase et prérequis.
 2. Objectifs pédagogiques observables.
