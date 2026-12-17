@@ -6,9 +6,9 @@ Dernière mise à jour : 17 décembre 2026
 - **Objectif :** autonomie avancée en Rust au 30 novembre 2027.
 - **Rythme visé :** 20 à 30 minutes par séance.
 - **Phase actuelle :** Phase 1 — Fondations.
-- **Dernier cours validé :** Jour 009 — Tuples, tableaux et vecteurs de tuples.
-- **Prochain cours :** Jour 010, selon le programme de la Phase 1.
-- **Statut global :** formation en cours ; neuf cours validés.
+- **Dernier cours validé :** Jour 010 — Structures (`struct`), emprunts et ownership.
+- **Prochain cours :** Jour 011, selon le programme de la Phase 1.
+- **Statut global :** formation en cours ; dix cours validés.
 
 ## Phases
 | Phase | Statut | Projet de fin de phase |
@@ -32,7 +32,7 @@ Dernière mise à jour : 17 décembre 2026
 | Jour 005 | Boucles (`loop`, `while`, `for`, `break`, `continue`) | Validé |
 | Jour 006 | Tableaux (`array`) et collections (`Vec`) | Validé |
 | Jour 007 | Chaînes de caractères (`String` et `&str`) | Validé |
-| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |\n| Jour 009 | Tuples, tableaux et vecteurs de tuples | Validé |
+| Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |\n| Jour 009 | Tuples, tableaux et vecteurs de tuples | Validé |\n| Jour 010 | Structures (`struct`), emprunts et ownership | Validé |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
@@ -104,7 +104,7 @@ Dernière mise à jour : 17 décembre 2026
 - Combiner une fonction retournant un booléen avec une condition if / else.
 - Utiliser || et ! pour exprimer une règle de contrôle qualité.
 - Incrémenter des compteurs dans une boucle et afficher le bilan après le parcours.
-\n## Compétences à revoir
+\n- Définir une structure avec `struct`, créer des instances et accéder aux champs nommés.\n- Utiliser `#[derive(Debug)]` et les formats `{:?}` / `{:#?}` pour inspecter une structure.\n- Écrire une fonction qui reçoit une référence immuable (`&T`) ou mutable (`&mut T`).\n- Distinguer la mutabilité d'une liaison (`let mut`) du type de référence attendu par une fonction (`&mut T`) et de l'emprunt créé à l'appel (`&mut variable`).\n- Comprendre qu'un passage par valeur (`T`) transfère la propriété d'une structure non-`Copy` et interdit sa réutilisation après le move.\n\n## Compétences à revoir
 - Consolider les priorités opératoires et la distinction entre expressions et instructions (notamment l'effet du point-virgule sur la valeur renvoyée par un bloc).
 - Continuer à pratiquer la construction de conditions composées et l'ordre des conditions métier, notamment dans des cas de supervision industrielle.
 - Renforcer la distinction entre afficher une valeur avec `println!` et produire une valeur avec une expression `if`.
@@ -148,3 +148,7 @@ Mettre ce fichier à jour après une validation réelle. Ne pas marquer une noti
 
 ## Observations pédagogiques — Jour 009
 Au Jour 009, les trois exercices ont été validés. Exercice 1 : création d'un tuple unique puis décomposition en trois variables. L'apprenant avait d'abord proposé une collection et une boucle, solution valide mais inutilement complexe pour un seul élément ; il a ensuite choisi la forme directe. Exercice 2 : parcours d'un tableau de cinq tuples, avec alerte si température supérieure à 80 °C ou machine non fonctionnelle. Une première décomposition portait sur le tableau au lieu de chaque tuple ; elle a été déplacée dans la boucle. Une erreur de comparaison entre flottant et entier a été corrigée en utilisant 80.0. Exercice 3 : création d'un Vec mutable, ajout avec push(), fonction est_conforme, parcours avec décomposition, compteurs conformes/défauts et bilan après la boucle. Le code final est correct. La version courte de la fonction, qui retourne directement temperature <= 80.0 && fonctionnelle, a été présentée comme amélioration idiomatique après validation.
+
+
+## Observations pédagogiques — Jour 010
+Les trois exercices sur les structures ont été validés. L'apprenant a produit seul une fonction d'affichage utilisant `&Capteur`, puis une fonction de mise à jour avec `&mut CarteElectronique`. La principale difficulté de l'exercice 2 était l'appel avec `&carte` au lieu de `&mut carte), ce qui a permis de clarifier les trois rôles de `mut`. Dans l'exercice 3, il a d'abord testé le diagnostic par valeur, puis commenté les réutilisations après transfert et observé que le diagnostic continuait de fonctionner. Il a correctement répondu que la signature `&CarteElectronique` convient si la fonction doit lire sans prendre la propriété. À réactiver : choix du mode de passage et diagnostics de valeur déplacée.
