@@ -58,9 +58,15 @@ fn afficher_carte(carte: &CarteElectronique) {
 }
 ```
 
-Appel : `afficher_carte(&carte);`
+**L'appel doit lui aussi contenir `&` :**
 
-La fonction peut lire la carte, mais n'en prend pas la propriété.
+```rust
+afficher_carte(&carte);
+```
+
+Pourquoi écrire `&carte` à l'appel ? Parce que la fonction attend une référence (`&CarteElectronique`), et non la carte elle-même. Le symbole `&` signifie ici : « prête cette carte à la fonction pour qu'elle puisse la consulter ».
+
+La fonction peut lire la carte, mais n'en prend pas la propriété. Après l'appel, le code appelant reste propriétaire et peut continuer à utiliser `carte`, ou appeler plusieurs fois `afficher_carte(&carte)`.
 
 ## 4. Emprunter une structure pour la modifier
 
@@ -72,7 +78,7 @@ fn mettre_a_jour_temperature(carte: &mut CarteElectronique) {
 }
 ```
 
-La variable propriétaire doit être déclarée mutable et l'appel doit transmettre une référence mutable :
+**L'appel doit transmettre lui aussi une référence mutable, avec `&mut` :**
 
 ```rust
 let mut carte = CarteElectronique {
@@ -84,10 +90,12 @@ let mut carte = CarteElectronique {
 mettre_a_jour_temperature(&mut carte);
 ```
 
+Pourquoi écrire `&mut carte` à l'appel ? Parce que la fonction attend une référence mutable (`&mut CarteElectronique`). On lui prête donc la carte avec l'autorisation de la modifier.
+
 Trois éléments ont des rôles distincts :
 - `let mut carte` rend la liaison mutable et autorise la création d'un emprunt mutable.
 - `carte: &mut CarteElectronique` indique le type de référence attendu par la fonction.
-- `&mut carte` crée et transmet cet emprunt lors de l'appel.
+- `&mut carte` crée et transmet cet emprunt mutable lors de l'appel.
 
 Enlever `mut` de la déclaration ne supprime pas la fonction : cela empêche simplement de créer cet emprunt mutable à partir de cette liaison.
 
@@ -96,28 +104,72 @@ Enlever `mut` de la déclaration ne supprime pas la fonction : cela empêche sim
 Une fonction peut recevoir directement la structure, sans `&` :
 
 ```rust
-fn diagnostiquer_carte(carte: CarteElectronique) {
-    println!("Slot : {}", carte.numero_slot);
+fn archiver_carte(carte: CarteElectronique) {
+    println!("Archivage de la carte : {:#?}", carte);
 }
 ```
 
-Appel : `diagnostiquer_carte(carte);`
+Appel :
 
-Pour une structure qui n'implémente pas `Copy`, cet appel transfère sa propriété à la fonction (*move*). Après l'appel, le code appelant ne peut plus utiliser cette variable. La fonction devient propriétaire de la valeur reçue.
+```rust
+archiver_carte(carte);
+```
 
-Si la fonction doit seulement consulter la carte et que le code appelant doit continuer à l'utiliser, il faut préférer `&CarteElectronique`.
+Ici, on ne prête pas la carte : on transmet sa propriété à la fonction. Pour une structure qui n'implémente pas `Copy`, cet appel transfère sa propriété (*move*). Après l'appel, le code appelant ne peut plus utiliser cette variable. La fonction devient propriétaire de la valeur reçue.
+
+À la fin de la fonction, si la valeur n'a pas été retournée ou stockée ailleurs, elle est détruite et ses ressources sont libérées automatiquement.
+
+Si la fonction doit seulement consulter la carte et que le code appelant doit continuer à l'utiliser, il faut préférer `&CarteElectronique`. Si elle doit la modifier sans en prendre la propriété, il faut préférer `&mut CarteElectronique`.
+
+Une fonction peut aussi rendre la propriété en retournant la valeur :
+
+```rust
+fn archiver_carte(carte: CarteElectronique) -> CarteElectronique {
+    println!("Archivage...");
+    carte
+}
+
+// Dans main :
+carte = archiver_carte(carte);
+```
+
+La propriété est alors rendue à l'appelant.
+
+## 6. Comprendre les symboles au moment de l'appel
+
+Il faut regarder **à la fois la signature de la fonction et son appel**. Les deux doivent correspondre.
+
+| Besoin | Paramètre de la fonction | Appel | Conséquence |
+|---|---|---|---|
+| Lire la carte | `&CarteElectronique` | `fonction(&carte)` | Emprunt immuable : la fonction consulte sans devenir propriétaire. |
+| Modifier la carte | `&mut CarteElectronique` | `fonction(&mut carte)` | Emprunt mutable : la fonction peut modifier sans prendre la propriété. |
+| Transférer la propriété | `CarteElectronique` | `fonction(carte)` | Move si le type n'est pas `Copy` : la fonction devient propriétaire. |
+
+**Astuce pour lire le code :**
+- `&carte` : « je prête la carte pour la consulter ».
+- `&mut carte` : « je prête la carte pour la modifier ».
+- `carte` sans `&` : « je transmets la valeur ; la propriété peut être déplacée ».
+
+Ne pas confondre :
+- `&` et `&mut` dans une signature décrivent le type de référence que la fonction reçoit.
+- `&` et `&mut` dans l'appel créent la référence transmise à la fonction.
+- `mut` devant le nom dans `let mut carte` rend la liaison mutable ; il ne crée pas à lui seul un emprunt mutable.
+
+## 7. Les règles essentielles des emprunts
+
+- Plusieurs références immuables (`&T`) peuvent coexister.
+- Une seule référence mutable (`&mut T`) peut être active à la fois.
+- Une référence mutable ne peut pas coexister avec des références immuables actives sur la même donnée.
+
+Ces règles évitent que plusieurs parties du programme modifient une donnée en même temps ou lisent une donnée pendant qu'elle est modifiée. Rust vérifie ces règles à la compilation.
+
+Les durées de vie (*lifetimes*) permettront d'étudier plus précisément combien de temps une référence peut rester valide ; elles seront abordées plus tard.
 
 ## À retenir
 
-| Besoin | Paramètre | Appel | Conséquence |
-|---|---|---|---|
-| Lire | `&CarteElectronique` | `fonction(&carte)` | Emprunt immuable |
-| Modifier | `&mut CarteElectronique` | `fonction(&mut carte)` | Emprunt mutable |
-| Transférer la propriété | `CarteElectronique` | `fonction(carte)` | Move si le type n'est pas `Copy` |
-
-## Points à réactiver
-- Le rôle de `mut` sur une liaison n'est pas le même que celui de `&mut` dans une signature.
+- Une valeur a un propriétaire à la fois. Sa propriété peut être transférée, puis éventuellement retournée.
 - Une référence ne transfère pas la propriété.
-- Un passage par valeur peut rendre la variable d'origine inutilisable après l'appel.
-- `#[derive(Debug)]` facilite le débogage ; il ne rend pas une structure copiable.
-
+- `&T` permet de consulter ; `&mut T` permet de modifier.
+- Le symbole utilisé à l'appel doit correspondre au paramètre de la fonction : `&carte`, `&mut carte` ou `carte`.
+- Une structure ne devient pas automatiquement `Copy` parce que ses champs sont des types simples. `#[derive(Debug)]` ne la rend pas copiable.
+- `mut` sur une liaison et `&mut` pour un emprunt ont des rôles différents.
