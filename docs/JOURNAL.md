@@ -155,12 +155,11 @@ Ce journal conserve les séances réellement suivies et les décisions pédagogi
 - **Exercice 1 — Construire et consulter un capteur :** validé. L'apprenant a créé `Capteur`, la fonction associée `nouvelle(numero) -> Self` et la méthode `afficher(&self)`. Il a créé une instance avec `Capteur::nouvelle(3)`, puis l'a affichée.
 - **Exercice 2 — Modifier et protéger le capteur :** validé. La méthode `modifier_temperature(&mut self, temperature: f32)` vérifie que la valeur est comprise entre -40.0 et 125.0 inclus. L'essai avec -50.0 a montré que l'affectation n'a pas lieu et que la température précédente (20 °C) est conservée.
 - **Exercice 3 — Cycle de vie :** la méthode `desactiver(&mut self)` a été corrigée et finalement écrite correctement. Elle impose `self.actif = false` lorsque le capteur est actif et signale le cas où il est déjà désactivé. L'apprenant a compris pourquoi `!self.actif` serait une bascule et non une commande de désactivation idempotente.
-- **Manipulation ownership :** l'apprenant a ajouté correctement `archiver(self)` et l'appel `capteur.archiver()` dans `main`. Le test consistant à réutiliser `capteur` après cet appel pour observer l'erreur de valeur déplacée reste à effectuer ; cette dernière manipulation n'est donc pas encore validée.
+- **Manipulation ownership :** l'apprenant a ajouté `archiver(self)`, puis a volontairement appelé `capteur.afficher()` après `capteur.archiver()`. Rust a produit l'erreur E0382 (*borrow of moved value*). Le diagnostic précise que `capteur` a été déplacé par l'appel à `archiver`, car le récepteur `self` prend possession de l'instance. L'apprenant a ainsi observé et confirmé concrètement le move.
 - **Compétences démontrées :** associer des méthodes à une structure, construire une instance avec une fonction associée, consulter et modifier l'instance, appliquer une règle métier avant affectation et concevoir une commande idempotente.
-- **Bilan provisoire :** exercices 1 et 2 validés ; comportement de désactivation validé ; dernière observation du move après `archiver(self)` en attente. Le Jour 011 ne sera déclaré entièrement validé qu'après cette vérification.
-- Prochaine étape : ajouter temporairement `capteur.afficher()` après `capteur.archiver()`, compiler et interpréter le diagnostic du compilateur.
+- **Bilan : Jour 011 entièrement validé.** Les trois exercices sont validés, y compris l'observation de l'erreur E0382 après le move. L'apprenant a compris la différence entre emprunter une instance et en transférer la propriété.
 
 ## Synchronisation documentaire du dépôt — 18 décembre 2026
 - Ajout des trois fichiers du Jour 011 : cours, énoncés des exercices et correction/bilan provisoire.
 - Mise à jour de l'index de la Phase 1, du README principal et de la progression personnelle.
-- Le statut reste volontairement « en cours » tant que le test d'utilisation après move n'a pas été observé.
+- Après la séance, le diagnostic E0382 a été observé et interprété ; le Jour 011 est désormais entièrement validé.
