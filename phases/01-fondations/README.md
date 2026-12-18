@@ -16,6 +16,6 @@ La phase contient les premières séances du parcours.
 | 010 | Structures (`struct`), emprunts et ownership | [Cours](cours/jour-010.md) | [Énoncés](exercices/jour-010-exercices.md) | [Correction](corrections/jour-010-correction.md) |
 | 011 | `impl`, méthodes et récepteur `self` | [Cours](cours/jour-011.md) | [Énoncés](exercices/jour-011-exercices.md) | [Correction](corrections/jour-011-correction.md) |
 
-**Progression :** les Jours 001 à 010 sont validés et consignés dans le journal. Le Jour 011 a commencé le 18 décembre 2026 ; les exercices 1 et 2 sont validés. La vérification finale du transfert de propriété après `archiver(self)` reste à effectuer.
+**Progression :** les Jours 001 à 011 sont validés et consignés dans le journal. Le Jour 011 a été validé le 18 décembre 2026 : trois exercices réalisés, dont l'observation et l'interprétation de l'erreur E0382 après le transfert de propriété par `archiver(self)`.
 
 Voir aussi le [programme général](../../docs/PROGRAMME.md), la [progression](../../docs/PROGRESSION.md) et les [conventions pédagogiques](../../docs/CONVENTIONS.md).
