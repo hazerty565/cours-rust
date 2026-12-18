@@ -1,14 +1,15 @@
 # Progression personnelle
 
-Dernière mise à jour : 17 décembre 2026
+Dernière mise à jour : 18 décembre 2026
 
 ## État général
 - **Objectif :** autonomie avancée en Rust au 30 novembre 2027.
 - **Rythme visé :** 20 à 30 minutes par séance.
 - **Phase actuelle :** Phase 1 — Fondations.
-- **Dernier cours validé :** Jour 010 — Structures (`struct`), emprunts et ownership.
-- **Prochain cours :** Jour 011, selon le programme de la Phase 1.
-- **Statut global :** formation en cours ; dix cours validés.
+- **Dernier cours entièrement validé :** Jour 010 — Structures (`struct`), emprunts et ownership.
+- **Séance en cours :** Jour 011 — `impl`, méthodes et récepteur `self`.
+- **Prochain cours :** Jour 012, après validation complète du Jour 011.
+- **Statut global :** formation en cours ; dix cours entièrement validés et Jour 011 en cours.
 
 ## Phases
 | Phase | Statut | Projet de fin de phase |
@@ -35,6 +36,7 @@ Dernière mise à jour : 17 décembre 2026
 | Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |
 | Jour 009 | Tuples, tableaux et vecteurs de tuples | Validé |
 | Jour 010 | Structures (`struct`), emprunts et ownership | Validé |
+| Jour 011 | `impl`, méthodes et récepteur `self` | En cours — exercices 1 et 2 validés ; test final du move à effectuer |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
@@ -106,7 +108,15 @@ Dernière mise à jour : 17 décembre 2026
 - Combiner une fonction retournant un booléen avec une condition if / else.
 - Utiliser || et ! pour exprimer une règle de contrôle qualité.
 - Incrémenter des compteurs dans une boucle et afficher le bilan après le parcours.
-\n- Définir une structure avec `struct`, créer des instances et accéder aux champs nommés.\n- Utiliser `#[derive(Debug)]` et les formats `{:?}` / `{:#?}` pour inspecter une structure.\n- Écrire une fonction qui reçoit une référence immuable (`&T`) ou mutable (`&mut T`).\n- Distinguer la mutabilité d'une liaison (`let mut`) du type de référence attendu par une fonction (`&mut T`) et de l'emprunt créé à l'appel (`&mut variable`).\n- Comprendre qu'un passage par valeur (`T`) transfère la propriété d'une structure non-`Copy` et interdit sa réutilisation après le move.\n\n## Compétences à revoir
+\n- Définir une structure avec `struct`, créer des instances et accéder aux champs nommés.\n- Utiliser `#[derive(Debug)]` et les formats `{:?}` / `{:#?}` pour inspecter une structure.\n- Écrire une fonction qui reçoit une référence immuable (`&T`) ou mutable (`&mut T`).\n- Distinguer la mutabilité d'une liaison (`let mut`) du type de référence attendu par une fonction (`&mut T`) et de l'emprunt créé à l'appel (`&mut variable`).\n- Comprendre qu'un passage par valeur (`T`) transfère la propriété d'une structure non-`Copy` et interdit sa réutilisation après le move.\n\n- Associer des méthodes et fonctions à une structure avec un bloc `impl Type`.
+- Distinguer une fonction associée appelée avec `Type::fonction()` d'une méthode appelée avec `instance.methode()`.
+- Utiliser `Self` pour désigner le type actuellement implémenté.
+- Écrire une méthode de consultation avec `&self` et une méthode de modification avec `&mut self`.
+- Comprendre qu'un récepteur `self` consomme l'instance et peut provoquer un transfert de propriété (*move*) pour un type non-`Copy`.
+- Valider une valeur avant affectation avec une condition composée utilisant `&&`.
+- Distinguer une commande idempotente qui impose un état (`self.actif = false`) d'une bascule qui inverse cet état (`!self.actif`).
+
+## Compétences à revoir
 - Consolider les priorités opératoires et la distinction entre expressions et instructions (notamment l'effet du point-virgule sur la valeur renvoyée par un bloc).
 - Continuer à pratiquer la construction de conditions composées et l'ordre des conditions métier, notamment dans des cas de supervision industrielle.
 - Renforcer la distinction entre afficher une valeur avec `println!` et produire une valeur avec une expression `if`.
@@ -155,3 +165,7 @@ Au Jour 009, les trois exercices ont été validés. Exercice 1 : création d'un
 
 ## Observations pédagogiques — Jour 010
 Les trois exercices sur les structures ont été validés. L'apprenant a produit seul une fonction d'affichage utilisant `&Capteur`, puis une fonction de mise à jour avec `&mut CarteElectronique`. La principale difficulté de l'exercice 2 était l'appel avec `&carte` au lieu de `&mut carte`, ce qui a permis de clarifier les trois rôles de `mut`. Dans l'exercice 3, il a d'abord testé le diagnostic par valeur, puis commenté les réutilisations après transfert et observé que le diagnostic continuait de fonctionner. Il a correctement répondu que la signature `&CarteElectronique` convient si la fonction doit lire sans prendre la propriété. À réactiver : choix du mode de passage et diagnostics de valeur déplacée.
+
+
+## Observations pédagogiques — Jour 011
+L'apprenant a correctement répondu au checkpoint sur `&self`, `&mut self`, `self` et les fonctions associées. Les exercices 1 et 2 ont été validés. Dans l'exercice 3, plusieurs essais ont permis de distinguer une commande de désactivation idempotente d'une bascule booléenne. La méthode finale `desactiver(&mut self)` est correcte. La méthode `archiver(self)` et son appel ont été ajoutés, mais la tentative d'utilisation de l'ancienne variable après le move n'a pas encore été testée. Ne pas considérer le Jour 011 comme entièrement validé avant cette observation.
