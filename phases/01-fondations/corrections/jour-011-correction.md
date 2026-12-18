@@ -106,11 +106,22 @@ capteur.archiver();
 capteur.afficher(); // erreur attendue : utilisation après move
 ```
 
-**État de validation au 18 décembre 2026 :**
+**État de validation au 18 décembre 2026 : Jour 011 entièrement validé.**
 - La méthode `desactiver(&mut self)` a été écrite correctement et son comportement idempotent a été compris.
-- La méthode `archiver(self)` a été ajoutée correctement au code fourni.
-- L'appel à `archiver()` est présent dans `main`.
-- La tentative de réutilisation après archivage et l'observation du diagnostic du compilateur restent à confirmer. Ne pas considérer cette dernière manipulation comme validée avant le test.
+- La méthode `archiver(self)` a été ajoutée et appelée dans `main`.
+- L'apprenant a ensuite appelé `capteur.afficher()` après `capteur.archiver()` et a obtenu le diagnostic E0382.
+- Le message indique explicitement que `capteur` a été déplacé lors de l'appel à `archiver()`, car cette méthode prend possession du récepteur `self`.
+- L'apprenant a ainsi observé concrètement qu'une instance consommée par une méthode ne peut plus être utilisée via son ancienne variable.
+
+Diagnostic observé dans Rust Playground :
+```text
+error[E0382]: borrow of moved value: `capteur`
+capteur.archiver(); // capteur moved due to this method call
+capteur.afficher(); // value borrowed here after move
+```
+Le type `Capteur` n'implémente pas le trait `Copy`. Les champs `u32`, `f32` et `bool` sont individuellement copiables, mais cela ne rend pas automatiquement la structure entière `Copy`.
+
+**Bilan de validation :** exercices 1, 2 et 3 validés, y compris l'observation du move et l'interprétation de E0382.
 
 ## Bilan pédagogique du Jour 011
 
@@ -125,5 +136,5 @@ Notions travaillées :
 - validation d'une température avec une condition composée ;
 - idempotence d'une commande de désactivation.
 
-Compétences démontrées : exercices 1 et 2 validés ; partie fonctionnelle de l'exercice 3 validée. La dernière expérience de move après `archiver()` reste à tester.
+Compétences démontrées : les trois exercices sont validés. L'apprenant a interprété le diagnostic E0382 et identifié que `archiver(self)` consomme l'instance.
 
