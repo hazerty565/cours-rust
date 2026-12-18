@@ -6,10 +6,9 @@ Dernière mise à jour : 18 décembre 2026
 - **Objectif :** autonomie avancée en Rust au 30 novembre 2027.
 - **Rythme visé :** 20 à 30 minutes par séance.
 - **Phase actuelle :** Phase 1 — Fondations.
-- **Dernier cours entièrement validé :** Jour 010 — Structures (`struct`), emprunts et ownership.
-- **Séance en cours :** Jour 011 — `impl`, méthodes et récepteur `self`.
-- **Prochain cours :** Jour 012, après validation complète du Jour 011.
-- **Statut global :** formation en cours ; dix cours entièrement validés et Jour 011 en cours.
+- **Dernier cours validé :** Jour 011 — `impl`, méthodes et récepteur `self`.
+- **Prochain cours :** Jour 012 — selon le programme de la Phase 1.
+- **Statut global :** formation en cours ; onze cours entièrement validés.
 
 ## Phases
 | Phase | Statut | Projet de fin de phase |
@@ -36,7 +35,7 @@ Dernière mise à jour : 18 décembre 2026
 | Jour 008 | Fonctions, paramètres et valeurs de retour | Validé |
 | Jour 009 | Tuples, tableaux et vecteurs de tuples | Validé |
 | Jour 010 | Structures (`struct`), emprunts et ownership | Validé |
-| Jour 011 | `impl`, méthodes et récepteur `self` | En cours — exercices 1 et 2 validés ; test final du move à effectuer |
+| Jour 011 | `impl`, méthodes et récepteur `self` | Validé — trois exercices et diagnostic E0382 interprété |
 
 ## Compétences acquises
 - Identifier `main` comme point d'entrée d'un programme Rust exécutable classique.
@@ -168,4 +167,8 @@ Les trois exercices sur les structures ont été validés. L'apprenant a produit
 
 
 ## Observations pédagogiques — Jour 011
-L'apprenant a correctement répondu au checkpoint sur `&self`, `&mut self`, `self` et les fonctions associées. Les exercices 1 et 2 ont été validés. Dans l'exercice 3, plusieurs essais ont permis de distinguer une commande de désactivation idempotente d'une bascule booléenne. La méthode finale `desactiver(&mut self)` est correcte. La méthode `archiver(self)` et son appel ont été ajoutés, mais la tentative d'utilisation de l'ancienne variable après le move n'a pas encore été testée. Ne pas considérer le Jour 011 comme entièrement validé avant cette observation.
+L'apprenant a correctement répondu au checkpoint sur `&self`, `&mut self`, `self` et les fonctions associées. Les exercices 1 et 2 ont été validés. Dans l'exercice 3, plusieurs essais ont permis de distinguer une commande de désactivation idempotente d'une bascule booléenne. La méthode finale `desactiver(&mut self)` est correcte. La méthode `archiver(self)` et son appel ont été ajoutés, mais la tentative d'utilisation de l'ancienne variable après le move n'a pas encore été testée. Le Jour 011 est désormais entièrement validé : l'apprenant a compilé le test après `archiver(self)`, observé E0382 (*borrow of moved value*) et compris que la méthode consomme l'instance. Les trois exercices sont validés.
+
+
+## Validation finale — Jour 011 — 18 décembre 2026
+Le test d'ownership a été effectué dans Rust Playground. Après `capteur.archiver()`, l'appel `capteur.afficher()` déclenche E0382 (*borrow of moved value*). Le diagnostic précise que le récepteur `self` de `archiver` déplace la valeur et que `Capteur` n'implémente pas `Copy`. L'apprenant a fourni le message complet et la cause est identifiée. **Jour 011 entièrement validé : exercices 1, 2 et 3.**
