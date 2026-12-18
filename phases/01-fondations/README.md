@@ -14,7 +14,8 @@ La phase contient les premières séances du parcours.
 | 008 | Fonctions, paramètres et valeurs de retour | [Cours](cours/jour-008.md) | [Énoncés](exercices/jour-008-exercices.md) | [Correction](corrections/jour-008-correction.md) |
 | 009 | Tuples, tableaux et vecteurs de tuples | [Cours](cours/jour-009.md) | [Énoncés](exercices/jour-009-exercices.md) | [Correction](corrections/jour-009-correction.md) |
 | 010 | Structures (`struct`), emprunts et ownership | [Cours](cours/jour-010.md) | [Énoncés](exercices/jour-010-exercices.md) | [Correction](corrections/jour-010-correction.md) |
+| 011 | `impl`, méthodes et récepteur `self` | [Cours](cours/jour-011.md) | [Énoncés](exercices/jour-011-exercices.md) | [Correction](corrections/jour-011-correction.md) |
 
-**Progression :** les Jours 001 à 010 sont validés et consignés dans le journal. Le Jour 010 a été validé le 17 décembre 2026 après la réalisation des trois exercices. Le Jour 011 est la prochaine séance.
+**Progression :** les Jours 001 à 010 sont validés et consignés dans le journal. Le Jour 011 a commencé le 18 décembre 2026 ; les exercices 1 et 2 sont validés. La vérification finale du transfert de propriété après `archiver(self)` reste à effectuer.
 
 Voir aussi le [programme général](../../docs/PROGRAMME.md), la [progression](../../docs/PROGRESSION.md) et les [conventions pédagogiques](../../docs/CONVENTIONS.md).
