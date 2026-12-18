@@ -173,3 +173,23 @@ Les durées de vie (*lifetimes*) permettront d'étudier plus précisément combi
 - Le symbole utilisé à l'appel doit correspondre au paramètre de la fonction : `&carte`, `&mut carte` ou `carte`.
 - Une structure ne devient pas automatiquement `Copy` parce que ses champs sont des types simples. `#[derive(Debug)]` ne la rend pas copiable.
 - `mut` sur une liaison et `&mut` pour un emprunt ont des rôles différents.
+
+## 8. Ce que je voudrais que tu retiennes
+
+### `&T`
+
+**Je consulte**
+
+Je regarde une carte sans en prendre la propriété ni la modifier.
+
+### `&mut T`
+
+**Je modifie**
+
+Je prête temporairement un accès exclusif pour modifier une carte.
+
+### `T`
+
+**Je prends possession**
+
+Je reçois la propriété de la carte si son type n'est pas `Copy`.
